@@ -1,0 +1,9 @@
+test_full_state_bounds (__main__.Tests.test_full_state_bounds) ... ok
+test_permutation_lp (__main__.Tests.test_permutation_lp) ... ok
+test_rank_mapping (__main__.Tests.test_rank_mapping) ... ok
+test_small_exact (__main__.Tests.test_small_exact) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.324s
+
+OK
