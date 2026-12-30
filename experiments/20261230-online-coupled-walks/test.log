@@ -1,0 +1,10 @@
+test_marginal_uniform_all_orders (__main__.Tests.test_marginal_uniform_all_orders) ... ok
+test_one_step_marginal_exact (__main__.Tests.test_one_step_marginal_exact) ... ok
+test_partial_model_and_full_truth (__main__.Tests.test_partial_model_and_full_truth) ... ok
+test_replay_budget_and_pilot (__main__.Tests.test_replay_budget_and_pilot) ... ok
+test_updates_only_observed (__main__.Tests.test_updates_only_observed) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.172s
+
+OK

@@ -1,0 +1,7 @@
+64 iid 16 {'plug_ratio': 0.075063, 'sample_direct_ratio': 0.985064, 'plug_bias': 0.000897, 'exact_fraction': 0.012695, 'interval_width': 0.199768, 'known_frac': 0.574914}
+64 online-model 16 {'plug_ratio': 0.073089, 'sample_direct_ratio': 0.80174, 'plug_bias': 0.000904, 'exact_fraction': 0.011963, 'interval_width': 0.198696, 'known_frac': 0.575249}
+256 iid 16 {'plug_ratio': 0.047426, 'sample_direct_ratio': 0.972019, 'plug_bias': 0.001165, 'exact_fraction': 0.176758, 'interval_width': 0.039955, 'known_frac': 0.700378}
+256 online-model 16 {'plug_ratio': 0.046043, 'sample_direct_ratio': 0.569063, 'plug_bias': 0.001091, 'exact_fraction': 0.185547, 'interval_width': 0.039915, 'known_frac': 0.700552}
+1024 iid 16 {'plug_ratio': 0.024917, 'sample_direct_ratio': 1.041202, 'plug_bias': 0.000377, 'exact_fraction': 0.348389, 'interval_width': 0.007308, 'known_frac': 0.773328}
+1024 online-model 16 {'plug_ratio': 0.023655, 'sample_direct_ratio': 0.521133, 'plug_bias': 0.000374, 'exact_fraction': 0.35083, 'interval_width': 0.007156, 'known_frac': 0.773692}
+All partial-model probability bounds contain true p; exact collapse verified.

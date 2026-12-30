@@ -1,0 +1,49 @@
+{
+  "all_cells": 54,
+  "eligible_cells": 47,
+  "graphs": 27,
+  "hypotheses": {
+    "H1": {
+      "mean": 0.5900978740732288,
+      "lo": 0.5427244283738893,
+      "hi": 0.6381742282913548
+    },
+    "H2": {
+      "mean": 0.17622370224645964,
+      "lo": 0.15295494239514135,
+      "hi": 0.1952164893147209
+    },
+    "H3": {
+      "mean": 0.10113482339365079,
+      "lo": 0.08196320763278236,
+      "hi": 0.12006938741765372
+    },
+    "H4": {
+      "mean": 0.8017637835671061,
+      "lo": 0.7740784625031294,
+      "hi": 0.8295956433105531
+    }
+  }
+}
+  64 iid            proxy 0.9978 [0.9944,1.0012] direct 0.9904 wall 0.13s
+  64 distance       proxy 0.5360 [0.4709,0.6025] direct 0.5365 wall 0.98s
+  64 oracle-rank    proxy 0.4851 [0.4318,0.5424] direct 0.4876 wall 0.98s
+  64 frozen-return  proxy 0.9413 [0.9273,0.9549] direct 0.9408 wall 2.10s
+  64 online-return  proxy 0.9413 [0.9273,0.9549] direct 0.9408 wall 2.59s
+  64 frozen-model   proxy 0.8018 [0.7741,0.8296] direct 0.7978 wall 1.23s
+  64 online-model   proxy 0.8018 [0.7741,0.8296] direct 0.7978 wall 1.37s
+ 256 iid            proxy 0.9982 [0.9966,0.9997] direct 0.9739 wall 0.44s
+ 256 distance       proxy 0.5357 [0.4707,0.6020] direct 0.5245 wall 3.89s
+ 256 oracle-rank    proxy 0.4857 [0.4324,0.5429] direct 0.4720 wall 3.94s
+ 256 frozen-return  proxy 0.8996 [0.8770,0.9217] direct 0.8925 wall 5.30s
+ 256 online-return  proxy 0.7663 [0.7307,0.8015] direct 0.7745 wall 12.34s
+ 256 frozen-model   proxy 0.6552 [0.6074,0.7024] direct 0.6465 wall 4.41s
+ 256 online-model   proxy 0.5901 [0.5427,0.6382] direct 0.5721 wall 8.26s
+1024 iid            proxy 0.9990 [0.9980,0.9999] direct 1.0136 wall 1.72s
+1024 distance       proxy 0.5355 [0.4707,0.6013] direct 0.5189 wall 15.03s
+1024 oracle-rank    proxy 0.4860 [0.4328,0.5431] direct 0.4902 wall 16.30s
+1024 frozen-return  proxy 0.8876 [0.8633,0.9112] direct 0.8992 wall 18.09s
+1024 online-return  proxy 0.6294 [0.5861,0.6719] direct 0.6328 wall 50.78s
+1024 frozen-model   proxy 0.6186 [0.5659,0.6704] direct 0.6208 wall 17.12s
+1024 online-model   proxy 0.5174 [0.4661,0.5715] direct 0.5228 wall 34.80s
+All eligible cells: 47/54; bootstrap over 27 graph clusters.
