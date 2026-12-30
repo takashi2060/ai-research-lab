@@ -6,9 +6,15 @@
       "id": "20261230-coupled-walks",
       "status": "completed",
       "report": "experiments/20261230-coupled-walks/report.md",
-      "next_action": "別IDで、有限のパイロット乱歩から到達順位を学ぶ方策を実装し、学習費用込みの同一遷移予算で独立・距離・真値rankと保留グラフ上のMSE・時間を比較する。"
+      "next_action": "後続の予算固定・学習型反相関実験を 20261230-online-coupled-walks で実施済み。次工程は後続の台帳項目を参照。"
+    },
+    {
+      "id": "20261230-online-coupled-walks",
+      "status": "completed",
+      "report": "experiments/20261230-online-coupled-walks/report.md",
+      "next_action": "新規seedと固定予算で、履歴から学んだ近似Qをマルチンゲール型制御変量にして不偏推定を試す。独立、反相関、制御変量のみ、併用、プラグインを比較。確率的行動遷移を含め、MSE・偏り・時間を実測。"
     }
   ],
-  "next_action": "完了した有限グラフ実験の次段階として、学習費用を含む予算固定の反相関推定を新規IDで検証する。実験一覧の未完了項目があればそちらを優先する。",
+  "next_action": "20261230-online-coupled-walks の次工程として、不偏な学習型制御変量と反相関の比較を別IDで実装・検証する。未完了の登録項目がある場合はそちらを優先する。",
   "notes": "GitHub運営開始時点。既存の旧記録は自動で転載しない。ここにはGitHub運営開始以降の実験を登録する。"
 }
