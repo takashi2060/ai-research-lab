@@ -1,7 +1,14 @@
 {
   "schema_version": 1,
-  "lab_status": "initialized",
-  "experiments": [],
-  "next_action": "既存の研究記録（R001等）を参照可能な範囲で確認し、重複しない研究を1件選定・実装・検証する。",
+  "lab_status": "active",
+  "experiments": [
+    {
+      "id": "20261230-coupled-walks",
+      "status": "completed",
+      "report": "experiments/20261230-coupled-walks/report.md",
+      "next_action": "別IDで、有限のパイロット乱歩から到達順位を学ぶ方策を実装し、学習費用込みの同一遷移予算で独立・距離・真値rankと保留グラフ上のMSE・時間を比較する。"
+    }
+  ],
+  "next_action": "完了した有限グラフ実験の次段階として、学習費用を含む予算固定の反相関推定を新規IDで検証する。実験一覧の未完了項目があればそちらを優先する。",
   "notes": "GitHub運営開始時点。既存の旧記録は自動で転載しない。ここにはGitHub運営開始以降の実験を登録する。"
 }
