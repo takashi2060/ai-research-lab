@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "lab_status": "initialized",
+  "experiments": [],
+  "next_action": "既存の研究記録（R001等）を参照可能な範囲で確認し、重複しない研究を1件選定・実装・検証する。",
+  "notes": "GitHub運営開始時点。既存の旧記録は自動で転載しない。ここにはGitHub運営開始以降の実験を登録する。"
+}
