@@ -12,9 +12,15 @@
       "id": "20261230-online-coupled-walks",
       "status": "completed",
       "report": "experiments/20261230-online-coupled-walks/report.md",
-      "next_action": "新規seedと固定予算で、履歴から学んだ近似Qをマルチンゲール型制御変量にして不偏推定を試す。独立、反相関、制御変量のみ、併用、プラグインを比較。確率的行動遷移を含め、MSE・偏り・時間を実測。"
+      "next_action": "学習型制御変量・確率的遷移の比較を 20261231-martingale-walks で実施済み。次工程は後続の台帳項目を参照。"
+    },
+    {
+      "id": "20261231-martingale-walks",
+      "status": "completed",
+      "report": "experiments/20261231-martingale-walks/report.md",
+      "next_action": "新規グラフ・固定遷移予算で、選択行動を条件とする遷移の周辺分布を保ちながら置換乱数を独立・共通・反対順位で結合し、行動CV後の遷移ノイズを減らせるか実測。シミュレータの乱数制御可能性とブラックボックス条件を分ける。"
     }
   ],
-  "next_action": "20261230-online-coupled-walks の次工程として、不偏な学習型制御変量と反相関の比較を別IDで実装・検証する。未完了の登録項目がある場合はそちらを優先する。",
+  "next_action": "20261231-martingale-walks の発見を継承し、遷移ノイズの結合と行動CVの併用を別IDで検証する。未完了項目があればそちらを優先。",
   "notes": "GitHub運営開始時点。既存の旧記録は自動で転載しない。ここにはGitHub運営開始以降の実験を登録する。"
 }
