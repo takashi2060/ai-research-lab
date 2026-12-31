@@ -1,0 +1,19 @@
+wide completed 5/20, elapsed 0.99s
+wide completed 10/20, elapsed 1.98s
+wide completed 15/20, elapsed 2.89s
+wide completed 20/20, elapsed 3.70s
+polarized completed 5/20, elapsed 4.72s
+polarized completed 10/20, elapsed 5.58s
+polarized completed 15/20, elapsed 6.44s
+polarized completed 20/20, elapsed 7.31s
+narrow completed 5/20, elapsed 8.22s
+narrow completed 10/20, elapsed 9.04s
+narrow completed 15/20, elapsed 9.87s
+narrow completed 20/20, elapsed 10.69s
+shifted completed 5/20, elapsed 11.63s
+shifted completed 10/20, elapsed 12.56s
+shifted completed 15/20, elapsed 13.48s
+shifted completed 20/20, elapsed 14.26s
+cells=960, policies=3840, independent synthetic priors=80, MC draws=1600000
+checks: all 960 LP/analytic agreements, DP/LP order, explicit witnesses; MC max ECE diff=0.00123500, Brier diff=0.00007375
+numpy=2.3.5 scipy=1.17.0 time=14.34s; PASS
