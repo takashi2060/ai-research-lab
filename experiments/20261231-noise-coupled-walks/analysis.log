@@ -1,0 +1,32 @@
+primary graph cells per delta 11 excluded ['202612321100']
+
+delta=0.15
+opaque raw=1.00255 direct=1.01110 CV=0.36044 direct=0.34306 oracle-CV=0.27865 direct=0.27489 coverage=0.8869 sec=8.17
+independent raw=1.00255 direct=1.01110 CV=0.33655 direct=0.32492 oracle-CV=0.27865 direct=0.27489 coverage=0.8869 sec=4.95
+common-id raw=1.01217 direct=0.99233 CV=0.34758 direct=0.36753 oracle-CV=0.28941 direct=0.29683 coverage=0.8875 sec=5.18
+reverse-id raw=1.00000 direct=1.00838 CV=0.33355 direct=0.33899 oracle-CV=0.27544 direct=0.28748 coverage=0.8878 sec=4.97
+rank-noise raw=0.91773 direct=0.93085 CV=0.25212 direct=0.26004 oracle-CV=0.19371 direct=0.19256 coverage=0.8866 sec=5.45
+oracle-rank raw=0.91675 direct=0.91869 CV=0.25107 direct=0.25970 oracle-CV=0.19302 direct=0.19371 coverage=0.8864 sec=5.88
+
+delta=0.5
+opaque raw=1.00074 direct=0.98170 CV=0.79420 direct=0.77636 oracle-CV=0.75017 direct=0.73217 coverage=0.8874 sec=7.11
+independent raw=1.00074 direct=0.98170 CV=0.77011 direct=0.76145 oracle-CV=0.75017 direct=0.73217 coverage=0.8871 sec=4.68
+common-id raw=1.04914 direct=1.02422 CV=0.82022 direct=0.78722 oracle-CV=0.79994 direct=0.76776 coverage=0.8871 sec=4.50
+reverse-id raw=0.99556 direct=0.97001 CV=0.76469 direct=0.75092 oracle-CV=0.74462 direct=0.72537 coverage=0.8877 sec=4.99
+rank-noise raw=0.72384 direct=0.69070 CV=0.49396 direct=0.47788 oracle-CV=0.47390 direct=0.46197 coverage=0.8870 sec=5.88
+oracle-rank raw=0.71933 direct=0.65842 CV=0.48873 direct=0.45479 oracle-CV=0.46895 direct=0.43691 coverage=0.8874 sec=5.99
+
+hypotheses
+{'hypothesis': 'H1', 'delta': 0.15, 'metric': 'oracle-CV−theory', 'effect': np.float64(0.0011530450621982456), 'lo': -4.826959084813103e-05, 'hi': 0.0024139778494895584, 'threshold': 0.025, 'supported': True}
+{'hypothesis': 'H1', 'delta': 0.5, 'metric': 'oracle-CV−theory', 'effect': np.float64(0.00017155001443011378), 'lo': -0.002625038625606488, 'hi': 0.0028833774663491927, 'threshold': 0.025, 'supported': True}
+{'hypothesis': 'H2', 'delta': 0.5, 'metric': 'independent−rank-noise CV', 'effect': np.float64(0.27614941706146984), 'lo': 0.23767087809900575, 'hi': 0.318783864908649, 'threshold': 0.1, 'supported': True}
+{'hypothesis': 'H3', 'delta': 0.5, 'metric': 'reverse-id−rank-noise CV', 'effect': np.float64(0.27073038660225196), 'lo': 0.22998113373437565, 'hi': 0.3179050680485966, 'threshold': 0.05, 'supported': True}
+{'hypothesis': 'H4', 'delta': 0.5, 'metric': 'independent−oracle-rank oracle-CV', 'effect': np.float64(0.2812254435200631), 'lo': 0.24030780298968837, 'hi': 0.326163719113618, 'threshold': 0.1, 'supported': True}
+{'hypothesis': 'H5', 'delta': 0.15, 'metric': 'independent−rank-noise CV', 'effect': np.float64(0.08443474790147), 'lo': 0.07623238562001634, 'hi': 0.09358031045675526, 'threshold': 0.04, 'supported': True}
+curve 0.15 64 opaque=1.01328 independent=1.01328 common-id=1.01328 reverse-id=1.01328 rank-noise=1.01328 oracle-rank=1.01328
+curve 0.15 256 opaque=0.53772 independent=0.49275 common-id=0.50179 reverse-id=0.49013 rank-noise=0.43101 oracle-rank=0.42662
+curve 0.15 1024 opaque=0.36044 independent=0.33655 common-id=0.34758 reverse-id=0.33355 rank-noise=0.25212 oracle-rank=0.25107
+curve 0.5 64 opaque=1.00164 independent=1.00164 common-id=1.00164 reverse-id=1.00164 rank-noise=1.00164 oracle-rank=1.00164
+curve 0.5 256 opaque=0.86458 independent=0.82279 common-id=0.86316 reverse-id=0.82037 rank-noise=0.61206 oracle-rank=0.59752
+curve 0.5 1024 opaque=0.79420 independent=0.77011 common-id=0.82022 reverse-id=0.76469 rank-noise=0.49396 oracle-rank=0.48873
+excluded data retained; analysis complete

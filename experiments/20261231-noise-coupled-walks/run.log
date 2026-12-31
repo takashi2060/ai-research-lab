@@ -1,0 +1,13 @@
+ladder n=24 seed=202612319000 p=0.50195 elapsed=3.6s
+ladder n=24 seed=202612319001 p=0.26006 elapsed=9.9s
+ladder n=48 seed=202612319100 p=0.50195 elapsed=13.4s
+ladder n=48 seed=202612319101 p=0.37491 elapsed=20.8s
+chord n=24 seed=202612320000 p=0.33113 elapsed=24.0s
+chord n=24 seed=202612320001 p=0.24066 elapsed=30.7s
+chord n=48 seed=202612320100 p=0.56895 elapsed=34.4s
+chord n=48 seed=202612320101 p=0.21067 elapsed=42.1s
+modular n=24 seed=202612321000 p=0.64009 elapsed=47.4s
+modular n=24 seed=202612321001 p=0.21233 elapsed=56.1s
+modular n=48 seed=202612321100 p=0.05811 elapsed=60.2s
+modular n=48 seed=202612321101 p=0.27883 elapsed=68.2s
+rows=1296, cells=24, reps=96, total transition calls=169869312, elapsed=68.3s numpy=2.3.5; assertions passed

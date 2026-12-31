@@ -1,0 +1,10 @@
+test_all_conditional_marginals (__main__.Verify.test_all_conditional_marginals) ... ok
+test_known_model_no_unobserved_leakage (__main__.Verify.test_known_model_no_unobserved_leakage) ... ok
+test_oracle_cv_theory (__main__.Verify.test_oracle_cv_theory) ... ok
+test_rearrangement_all_orders (__main__.Verify.test_rearrangement_all_orders) ... ok
+test_simulated_pilot_and_reproducibility (__main__.Verify.test_simulated_pilot_and_reproducibility) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.639s
+
+OK
