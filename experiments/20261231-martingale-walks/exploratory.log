@@ -1,0 +1,10 @@
+ladder audit completed
+chord audit completed
+modular audit completed
+0.15 iid 5 {'cv_ratio': 0.348506, 'model_error_ratio': 0.071485, 'noise_ratio': 0.27699, 'cross_ratio': 3.1e-05, 'direct_ratio': 0.358522}
+0.15 anti 5 {'cv_ratio': 0.345548, 'model_error_ratio': 0.069429, 'noise_ratio': 0.277162, 'cross_ratio': -0.001043, 'direct_ratio': 0.331203}
+0.15 residual-oracle 5 {'cv_ratio': 0.325549, 'model_error_ratio': 0.048192, 'noise_ratio': 0.277816, 'cross_ratio': -0.000459, 'direct_ratio': 0.319196}
+0.5 iid 5 {'cv_ratio': 0.798856, 'model_error_ratio': 0.046159, 'noise_ratio': 0.751552, 'cross_ratio': 0.001145, 'direct_ratio': 0.751487}
+0.5 anti 5 {'cv_ratio': 0.794701, 'model_error_ratio': 0.043896, 'noise_ratio': 0.750451, 'cross_ratio': 0.000355, 'direct_ratio': 0.798623}
+0.5 residual-oracle 5 {'cv_ratio': 0.778319, 'model_error_ratio': 0.026382, 'noise_ratio': 0.75181, 'cross_ratio': 0.000126, 'direct_ratio': 0.766255}
+24 independent primary replays matched, max difference 4.44e-16; decomposition all checked

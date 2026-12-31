@@ -1,0 +1,11 @@
+test_all_ranks_uniform (__main__.Tests.test_all_ranks_uniform) ... ok
+test_centering_and_one_step_oracle (__main__.Tests.test_centering_and_one_step_oracle) ... ok
+test_oracle_theory_general (__main__.Tests.test_oracle_theory_general) ... ok
+test_replay_and_deterministic_zero (__main__.Tests.test_replay_and_deterministic_zero) ... ok
+test_sparse_model_dense_reference (__main__.Tests.test_sparse_model_dense_reference) ... ok
+test_update_uses_only_observed (__main__.Tests.test_update_uses_only_observed) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.254s
+
+OK

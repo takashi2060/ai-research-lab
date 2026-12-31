@@ -1,0 +1,14 @@
+ladder n=24 seed=202612310 elapsed=11.0s
+ladder n=24 seed=202612311 elapsed=22.4s
+ladder n=48 seed=202612410 elapsed=37.4s
+ladder n=48 seed=202612411 elapsed=53.2s
+chord n=24 seed=202613310 elapsed=63.7s
+chord n=24 seed=202613311 elapsed=74.3s
+chord n=48 seed=202613410 elapsed=93.4s
+chord n=48 seed=202613411 elapsed=109.2s
+modular n=24 seed=202614310 elapsed=119.2s
+modular n=24 seed=202614311 elapsed=130.3s
+modular n=48 seed=202614410 elapsed=145.1s
+modular n=48 seed=202614411 elapsed=159.5s
+rows=1728, cells=72, reps=128, collection transitions=226492416, raw replay budgets=216, raw replay transitions=113246208
+numpy=2.3.5, elapsed=159.6s; all assertions passed
