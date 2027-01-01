@@ -30,9 +30,15 @@
       "id": "20261231-performative-calibration",
       "status": "completed",
       "report": "experiments/20261231-performative-calibration/report.md",
-      "next_action": "新規seedで文脈ごとに異なる既知反応λ_iを実装し、均一格子・単一反応向け格子・頑健格子を比較。次に固定観測予算で反応を推定し、推定データと保留評価データを分離して校正・潜在分解能の劣化を測る。一様反応の有理数判定は異質反応へ直接外挿しない。"
+      "next_action": "異質反応・有限観測・校正と分解能の制約付き頑健化を 20270101-heterogeneous-calibration で実施済み。次工程は後続項目を参照。"
+    },
+    {
+      "id": "20270101-heterogeneous-calibration",
+      "status": "completed",
+      "report": "experiments/20270101-heterogeneous-calibration/report.md",
+      "next_action": "同一端点をもつ非線形反応 f_i(q)=affine(q)±κ_i q(1−q) の識別不能性を新規seedで検証。確率範囲を保つ曲率条件で、固定観測予算の端点のみvs端点＋中点と、曲率区間を含む頑健LPを比較し、真・保留校正E、Rz/Rθ、同時被覆、上界逸脱、歪み制約を測る。"
     }
   ],
-  "next_action": "新規seedで文脈ごとに異なる既知反応λ_iを実装し、均一格子・単一反応向け格子・頑健格子を比較。次に固定観測予算で反応を推定し、推定データと保留評価データを分離して校正・潜在分解能の劣化を測る。一様反応の有理数判定は異質反応へ直接外挿しない。",
+  "next_action": "同一端点をもつ非線形反応 f_i(q)=affine(q)±κ_i q(1−q) の識別不能性を新規seedで検証。確率範囲を保つ曲率条件で、固定観測予算の端点のみvs端点＋中点と、曲率区間を含む頑健LPを比較し、真・保留校正E、Rz/Rθ、同時被覆、上界逸脱、歪み制約を測る。",
   "notes": "GitHub運営開始時点。既存の旧記録は自動で転載しない。ここにはGitHub運営開始以降の実験を登録する。"
 }
