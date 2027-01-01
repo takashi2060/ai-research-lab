@@ -1,0 +1,21 @@
+test_certificate_constructive_random_weighted (__main__.Tests.test_certificate_constructive_random_weighted) ... ok
+test_exact_cp_nominal_tail (__main__.Tests.test_exact_cp_nominal_tail) ... ok
+test_fit_and_interval_grid (__main__.Tests.test_fit_and_interval_grid) ... FAIL
+test_holdout_reproducible (__main__.Tests.test_holdout_reproducible) ... ok
+test_robust_interval_upper_enumeration (__main__.Tests.test_robust_interval_upper_enumeration) ... ok
+test_true_fixedpoint_grid (__main__.Tests.test_true_fixedpoint_grid) ... ok
+test_weighted_certificate_counterexample (__main__.Tests.test_weighted_certificate_counterexample) ... ok
+test_weighted_transform_arbitrary_policy (__main__.Tests.test_weighted_transform_arbitrary_policy) ... ok
+
+======================================================================
+FAIL: test_fit_and_interval_grid (__main__.Tests.test_fit_and_interval_grid)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_experiment.py", line 81, in test_fit_and_interval_grid
+    self.assertGreaterEqual(fallback,1)
+AssertionError: 0 not greater than or equal to 1
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.328s
+
+FAILED (failures=1)

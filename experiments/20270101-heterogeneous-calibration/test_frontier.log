@@ -1,0 +1,8 @@
+test_distortion_identity_under_weighted_calibration (__main__.FrontierTests.test_distortion_identity_under_weighted_calibration) ... ok
+test_frontier_vs_discretized_brute_force (__main__.FrontierTests.test_frontier_vs_discretized_brute_force) ... ok
+test_seed_and_nested_budget_audit (__main__.FrontierTests.test_seed_and_nested_budget_audit) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.076s
+
+OK

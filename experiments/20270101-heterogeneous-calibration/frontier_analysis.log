@@ -1,0 +1,30 @@
+128 plug-in 0.0 ece=0.0614776 r_z=0.6987118 r_theta=0.5867809 estimate_d=0.0005042 bound=0.3618085 estimated_ece=0.0000000 empirical_ece=0.0628617 brier=0.2527378
+128 interval-robust 1.0 ece=0.0285412 r_z=0.1397119 r_theta=0.1323644 estimate_d=0.0069240 bound=0.3231333 estimated_ece=0.0244899 empirical_ece=0.0299336 brier=0.2487945
+128 mix 0.25 ece=0.0514441 r_z=0.5331527 r_theta=0.4382352 estimate_d=0.0021092 bound=0.3521397 estimated_ece=0.0061225 empirical_ece=0.0533346 brier=0.2517520
+128 frontier 0.25 ece=0.0441112 r_z=0.6148888 r_theta=0.5149249 estimate_d=0.0021092 bound=0.3294953 estimated_ece=0.0354590 empirical_ece=0.0465381 brier=0.2473152
+128 mix 0.5 ece=0.0430027 r_z=0.3891894 r_theta=0.3203824 estimate_d=0.0037141 bound=0.3424709 estimated_ece=0.0122450 empirical_ece=0.0447853 brier=0.2507662
+128 frontier 0.5 ece=0.0377883 r_z=0.4951508 r_theta=0.4000091 estimate_d=0.0037141 bound=0.3249912 estimated_ece=0.0350074 empirical_ece=0.0398933 brier=0.2473340
+128 mix 0.75 ece=0.0354836 r_z=0.2581757 r_theta=0.2187493 estimate_d=0.0053191 bound=0.3328021 estimated_ece=0.0183674 empirical_ece=0.0374834 brier=0.2497803
+128 frontier 0.75 ece=0.0330081 r_z=0.3501997 r_theta=0.2710531 estimate_d=0.0053191 bound=0.3237915 estimated_ece=0.0302716 empirical_ece=0.0353965 brier=0.2480519
+512 plug-in 0.0 ece=0.0283407 r_z=0.7973913 r_theta=0.6903240 estimate_d=0.0003574 bound=0.1778357 estimated_ece=0.0000000 empirical_ece=0.0317278 brier=0.2463635
+512 interval-robust 1.0 ece=0.0157461 r_z=0.1242430 r_theta=0.1186837 estimate_d=0.0048094 bound=0.1652191 estimated_ece=0.0055714 empirical_ece=0.0180550 brier=0.2488535
+512 mix 0.25 ece=0.0244617 r_z=0.6103614 r_theta=0.5110944 estimate_d=0.0014704 bound=0.1746815 estimated_ece=0.0013929 empirical_ece=0.0284636 brier=0.2469860
+512 frontier 0.25 ece=0.0218768 r_z=0.6340752 r_theta=0.4753760 estimate_d=0.0014704 bound=0.1672709 estimated_ece=0.0085619 empirical_ece=0.0254756 brier=0.2461692
+512 mix 0.5 ece=0.0211247 r_z=0.4392451 r_theta=0.3630661 estimate_d=0.0025834 bound=0.1715274 estimated_ece=0.0027857 empirical_ece=0.0248998 brier=0.2476085
+512 frontier 0.5 ece=0.0204803 r_z=0.4998648 r_theta=0.3711629 estimate_d=0.0025834 bound=0.1664148 estimated_ece=0.0076856 empirical_ece=0.0239175 brier=0.2470712
+512 mix 0.75 ece=0.0182252 r_z=0.2776251 r_theta=0.2330483 estimate_d=0.0036964 bound=0.1683733 estimated_ece=0.0041786 empirical_ece=0.0218185 brier=0.2482310
+512 frontier 0.75 ece=0.0191514 r_z=0.3499753 r_theta=0.2682094 estimate_d=0.0036964 bound=0.1657158 estimated_ece=0.0067991 empirical_ece=0.0225799 brier=0.2479478
+2048 plug-in 0.0 ece=0.0138078 r_z=0.8529968 r_theta=0.7258233 estimate_d=0.0003636 bound=0.0844792 estimated_ece=0.0000000 empirical_ece=0.0198817 brier=0.2449210
+2048 interval-robust 1.0 ece=0.0083410 r_z=0.1366462 r_theta=0.1297493 estimate_d=0.0041761 bound=0.0804672 estimated_ece=0.0012121 empirical_ece=0.0135506 brier=0.2488161
+2048 mix 0.25 ece=0.0120280 r_z=0.6641712 r_theta=0.5457112 estimate_d=0.0013167 bound=0.0834762 estimated_ece=0.0003030 empirical_ece=0.0194215 brier=0.2458948
+2048 frontier 0.25 ece=0.0113386 r_z=0.6940538 r_theta=0.5030156 estimate_d=0.0013167 bound=0.0816327 estimated_ece=0.0019364 empirical_ece=0.0170708 brier=0.2457671
+2048 mix 0.5 ece=0.0105827 r_z=0.4835321 r_theta=0.3910240 estimate_d=0.0022699 bound=0.0824732 estimated_ece=0.0006060 empirical_ece=0.0185448 brier=0.2468686
+2048 frontier 0.5 ece=0.0112060 r_z=0.5373980 r_theta=0.3719471 estimate_d=0.0022699 bound=0.0811433 estimated_ece=0.0017232 empirical_ece=0.0177607 brier=0.2468484
+2048 mix 0.75 ece=0.0093277 r_z=0.3075969 r_theta=0.2517628 estimate_d=0.0032230 bound=0.0814702 estimated_ece=0.0009091 empirical_ece=0.0171415 brier=0.2478423
+2048 frontier 0.75 ece=0.0103068 r_z=0.3513346 r_theta=0.2388826 estimate_d=0.0032230 bound=0.0807463 estimated_ece=0.0015015 empirical_ece=0.0171215 brier=0.2478697
+hypotheses [{'hypothesis': 'S1', 'value': 0, 'threshold': '=0', 'supported': 1}, {'hypothesis': 'S2a', 'value': 0.38533184895750006, 'threshold': '>=.20', 'supported': 1}, {'hypothesis': 'S2b', 'value': 0.708662341870105, 'threshold': '>=.60', 'supported': 1}, {'hypothesis': 'S3', 'value': 0.0052143198171758845, 'threshold': '>=0', 'supported': 1}, {'hypothesis': 'S4', 'value': 0, 'threshold': '=0', 'supported': 1}]
+B128 t=.50 F vs P E diff CI [0.02096541 0.0264444 ]
+B128 t=.50 F vs M E diff CI [0.00357708 0.00681098]
+B128 t=.50 F vs P Rz 0.49515075660514585 0.6987118227539527
+B128 t=.50 F vs M bound 0.32499122085476045 0.3424708883969531
+holdout population E difference mean 0.006547380702298699

@@ -1,0 +1,5 @@
+wide held-out frontier done, elapsed=11.6s
+polarized held-out frontier done, elapsed=23.6s
+narrow held-out frontier done, elapsed=30.4s
+shifted held-out frontier done, elapsed=38.0s
+rows=4608, training observations=393216, heldout outcomes=18874368, D_R<D_P cases=0, max positive U(F)-U(M)=0, elapsed=38.09s; PASS

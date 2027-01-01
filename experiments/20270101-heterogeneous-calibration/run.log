@@ -1,0 +1,20 @@
+wide 4/16 elapsed=9.0s
+wide 8/16 elapsed=17.7s
+wide 12/16 elapsed=23.5s
+wide 16/16 elapsed=28.2s
+polarized 4/16 elapsed=33.2s
+polarized 8/16 elapsed=39.7s
+polarized 12/16 elapsed=48.0s
+polarized 16/16 elapsed=52.1s
+narrow 4/16 elapsed=58.0s
+narrow 8/16 elapsed=62.8s
+narrow 12/16 elapsed=68.0s
+narrow 16/16 elapsed=72.0s
+shifted 4/16 elapsed=76.0s
+shifted 8/16 elapsed=80.1s
+shifted 12/16 elapsed=84.1s
+shifted 16/16 elapsed=88.2s
+known=2048 learned=4608 train-condition rows=576 models=256
+unique endpoint observations=393216 (nested budgets), held-out policy outcomes=18874368 (shared base draws within each dataset/budget)
+max LP transform difference=6.28837260042e-17; confidence noncoverage=30; bound violations across all (covered or not)=0
+numpy=2.3.5 scipy=1.17.0 elapsed=88.41s; PASS

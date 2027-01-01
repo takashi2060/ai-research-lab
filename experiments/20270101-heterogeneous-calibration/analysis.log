@@ -1,0 +1,44 @@
+hypotheses [{'hypothesis': 'H1a', 'value': 0, 'threshold': '=0', 'supported': 1}, {'hypothesis': 'H1b', 'value': 6.28837260042e-17, 'threshold': '<=1e-8', 'supported': 1}, {'hypothesis': 'H1c', 'value': 14, 'threshold': '>=1', 'supported': 1}, {'hypothesis': 'H2', 'value': 0.6354166666666667, 'threshold': '>=.15', 'supported': 1}, {'hypothesis': 'H3', 'value': 0.7823624421130617, 'threshold': '>=.20', 'supported': 1}, {'hypothesis': 'H4', 'value': 0.6120245213993201, 'threshold': '>=.05', 'supported': 1}, {'hypothesis': 'H5a', 'value': 0.921875, 'threshold': '>=.90', 'supported': 1}, {'hypothesis': 'H5b', 'value': 0, 'threshold': '=0', 'supported': 1}, {'hypothesis': 'H6', 'value': 1.0, 'threshold': '>=.80', 'supported': 1}]
+weighted certificate vs LP discrepancies=0; unweighted disagreements=14 (false positive 10, false negative 4), max scale discrepancy=6.28837260042e-17
+H2 known m8: span=192/192 uniform=70/192 difference=0.63542
+known 8 uniform feasible 70 mean E 0.01358144972736703 Rtheta 0.2558279125543537 Rz 0.3913485089687668
+known 8 pooled feasible 156 mean E 0.0003407347074794176 Rtheta 0.44707897292311044 Rz 0.5620209802403385
+known 8 envelope feasible 94 mean E 0.004739123584853465 Rtheta 0.4027550413535659 Rz 0.5829248297435998
+known 8 span feasible 192 mean E 9.903877462194895e-11 Rtheta 0.7246870977043178 Rz 0.9095381301781095
+known 16 uniform feasible 94 mean E 0.005080835862431349 Rtheta 0.40103086816164196 Rz 0.5876567858144515
+known 16 pooled feasible 187 mean E 2.735937491663924e-05 Rtheta 0.59564359494968 Rz 0.7067594502567366
+known 16 envelope feasible 152 mean E 0.00048110473251493146 Rtheta 0.486121408399375 Rz 0.668415574286974
+known 16 span feasible 192 mean E 9.897401482698356e-11 Rtheta 0.8323693953064012 Rz 0.9743316261109792
+H3 plugin span B128=0.06170012 B2048=0.01342826 reduction=0.782362; improvement diff CI [0.04490778 0.05161956]
+H4 same grid plugin=0.06170012 robust=0.02393813 reduction=0.612025; improvement diff CI [0.03420008 0.04128346]
+H5 coverages [0.96875, 0.953125, 0.921875] covered violations 0 covered span misses 0
+H6 optimism 1.0 estimated E 9.169034673907239e-11 true E 0.06170011799839167
+training
+128 cp 186 of 192 MAE 0.08947372395833335 lambda MAE 0.13175130208333333 interval width 0.6454438665644844 fallback 0
+512 cp 183 of 192 MAE 0.04461427408854166 lambda MAE 0.06541666666666666 interval width 0.33021530395033855 fallback 0
+2048 cp 177 of 192 MAE 0.02229432454427083 lambda MAE 0.03240641276041666 interval width 0.1605966231123177 fallback 0
+learn 128 uniform plug-in ece=0.045852 estimated_ece=0.005483 oracle_floor=0.013581 bound=0.353944 r_theta=0.278285 r_z=0.368569 z_covered=1.000000 empirical_ece=0.046751
+learn 128 uniform interval-robust ece=0.031822 estimated_ece=0.025986 oracle_floor=0.013581 bound=0.334954 r_theta=0.191340 r_z=0.280923 z_covered=1.000000 empirical_ece=0.032312
+learn 128 pooled plug-in ece=0.053539 estimated_ece=0.000000 oracle_floor=0.000523 bound=0.358739 r_theta=0.452209 r_z=0.448840 z_covered=0.453125 empirical_ece=0.054916
+learn 128 pooled interval-robust ece=0.024753 estimated_ece=0.024020 oracle_floor=0.000523 bound=0.323443 r_theta=0.102667 r_z=0.115260 z_covered=0.453125 empirical_ece=0.025985
+learn 128 span plug-in ece=0.061700 estimated_ece=0.000000 oracle_floor=0.000807 bound=0.362755 r_theta=0.614358 r_z=0.727189 z_covered=0.687500 empirical_ece=0.063033
+learn 128 span interval-robust ece=0.023938 estimated_ece=0.025424 oracle_floor=0.000807 bound=0.323470 r_theta=0.112612 r_z=0.145447 z_covered=0.687500 empirical_ece=0.024700
+learn 128 interval plug-in ece=0.049210 estimated_ece=0.004650 oracle_floor=0.015906 bound=0.359531 r_theta=0.281980 r_z=0.319927 z_covered=1.000000 empirical_ece=0.049645
+learn 128 interval interval-robust ece=0.038613 estimated_ece=0.032438 oracle_floor=0.015906 bound=0.337705 r_theta=0.213591 r_z=0.240665 z_covered=1.000000 empirical_ece=0.038637
+learn 512 uniform plug-in ece=0.025518 estimated_ece=0.011404 oracle_floor=0.013581 bound=0.182916 r_theta=0.289878 r_z=0.392590 z_covered=1.000000 empirical_ece=0.027210
+learn 512 uniform interval-robust ece=0.023827 estimated_ece=0.015191 oracle_floor=0.013581 bound=0.178367 r_theta=0.222167 r_z=0.329000 z_covered=1.000000 empirical_ece=0.025189
+learn 512 pooled plug-in ece=0.022952 estimated_ece=0.000026 oracle_floor=0.000430 bound=0.176404 r_theta=0.503872 r_z=0.540882 z_covered=0.432292 empirical_ece=0.026718
+learn 512 pooled interval-robust ece=0.014590 estimated_ece=0.005355 oracle_floor=0.000430 bound=0.165764 r_theta=0.104820 r_z=0.118127 z_covered=0.432292 empirical_ece=0.017659
+learn 512 span plug-in ece=0.028232 estimated_ece=0.000000 oracle_floor=0.000063 bound=0.177984 r_theta=0.696990 r_z=0.799365 z_covered=0.500000 empirical_ece=0.032272
+learn 512 span interval-robust ece=0.014688 estimated_ece=0.005477 oracle_floor=0.000063 bound=0.165713 r_theta=0.115656 r_z=0.133647 z_covered=0.500000 empirical_ece=0.017616
+learn 512 interval plug-in ece=0.021854 estimated_ece=0.001790 oracle_floor=0.005237 bound=0.177853 r_theta=0.403989 r_z=0.463331 z_covered=1.000000 empirical_ece=0.024633
+learn 512 interval interval-robust ece=0.017743 estimated_ece=0.007776 oracle_floor=0.005237 bound=0.168412 r_theta=0.131020 r_z=0.177398 z_covered=1.000000 empirical_ece=0.020169
+learn 2048 uniform plug-in ece=0.018375 estimated_ece=0.012822 oracle_floor=0.013581 bound=0.095200 r_theta=0.286381 r_z=0.403219 z_covered=1.000000 empirical_ece=0.020906
+learn 2048 uniform interval-robust ece=0.017950 estimated_ece=0.013596 oracle_floor=0.013581 bound=0.093961 r_theta=0.222409 r_z=0.343701 z_covered=1.000000 empirical_ece=0.020089
+learn 2048 pooled plug-in ece=0.010082 estimated_ece=0.000223 oracle_floor=0.000370 bound=0.083931 r_theta=0.461175 r_z=0.534846 z_covered=0.390625 empirical_ece=0.014066
+learn 2048 pooled interval-robust ece=0.008279 estimated_ece=0.001430 oracle_floor=0.000370 bound=0.080870 r_theta=0.105996 r_z=0.135828 z_covered=0.390625 empirical_ece=0.011613
+learn 2048 span plug-in ece=0.013428 estimated_ece=0.000000 oracle_floor=0.000000 bound=0.084474 r_theta=0.718683 r_z=0.854922 z_covered=0.390625 empirical_ece=0.019400
+learn 2048 span interval-robust ece=0.008599 estimated_ece=0.001232 oracle_floor=0.000000 bound=0.080621 r_theta=0.142351 r_z=0.134863 z_covered=0.390625 empirical_ece=0.013303
+learn 2048 interval plug-in ece=0.010433 estimated_ece=0.000389 oracle_floor=0.001101 bound=0.084356 r_theta=0.477931 r_z=0.598042 z_covered=1.000000 empirical_ece=0.014633
+learn 2048 interval interval-robust ece=0.008227 estimated_ece=0.001673 oracle_floor=0.001101 bound=0.081103 r_theta=0.104032 r_z=0.150234 z_covered=1.000000 empirical_ece=0.011727
+holdout max abs E diff 0.0249064428101 mean abs E diff 0.00580178205782783 mean abs Brier diff 0.0006258833115197488
