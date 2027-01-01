@@ -1,0 +1,7 @@
+wide: policies=3240, training=648, elapsed=42.17s
+polarized: policies=3240, training=648, elapsed=80.52s
+narrow: policies=3240, training=648, elapsed=129.42s
+shifted: policies=3240, training=648, elapsed=173.62s
+policies=12960, training=2592, oracle=144, twin comparisons=144, heldout policy outcomes=53084160, max_du=0.0, max_dd=1.6043982462021766e-10, covered violations=0, total violations=0
+numpy=2.3.5, scipy=1.17.0, elapsed=173.62s
+PASS: budget, twin identity, confidence-covered bounds, F constraints and output counts

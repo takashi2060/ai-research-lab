@@ -1,0 +1,14 @@
+test_bounds_and_frontier (__main__.Tests.test_bounds_and_frontier) ... ok
+test_budget_and_split (__main__.Tests.test_budget_and_split) ... ok
+test_conditional_cp (__main__.Tests.test_conditional_cp) ... ok
+test_design_objectives (__main__.Tests.test_design_objectives) ... ok
+test_fallback (__main__.Tests.test_fallback) ... ok
+test_shape_fit (__main__.Tests.test_shape_fit) ... ok
+test_shapes (__main__.Tests.test_shapes) ... ok
+test_twin_probes (__main__.Tests.test_twin_probes) ... ok
+test_vertices_independent_lp (__main__.Tests.test_vertices_independent_lp) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.557s
+
+OK
