@@ -1,0 +1,13 @@
+test_budgets_and_seeds (__main__.Tests.test_budgets_and_seeds) ... ok
+test_cp_exact_nominal_marginal (__main__.Tests.test_cp_exact_nominal_marginal) ... ok
+test_empty_interval_fallback (__main__.Tests.test_empty_interval_fallback) ... ok
+test_frontier_constraints (__main__.Tests.test_frontier_constraints) ... ok
+test_interval_bound_random_feasible (__main__.Tests.test_interval_bound_random_feasible) ... ok
+test_shapes_roots_endpoints (__main__.Tests.test_shapes_roots_endpoints) ... ok
+test_twin_identity_and_lower (__main__.Tests.test_twin_identity_and_lower) ... ok
+test_vertices_against_independent_lp (__main__.Tests.test_vertices_against_independent_lp) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.957s
+
+OK

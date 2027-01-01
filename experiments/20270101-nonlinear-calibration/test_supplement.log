@@ -1,0 +1,8 @@
+test_asymmetric_cubic_not_jointly_calibrated (__main__.CubicTests.test_asymmetric_cubic_not_jointly_calibrated) ... ok
+test_cubic_interpolation_and_monotonicity (__main__.CubicTests.test_cubic_interpolation_and_monotonicity) ... ok
+test_symmetric_constant_exact (__main__.CubicTests.test_symmetric_constant_exact) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.017s
+
+OK

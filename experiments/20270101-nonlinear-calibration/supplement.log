@@ -1,0 +1,19 @@
+symmetric 0 n 32 avg minimax 0.005140297826078459 min/max 3.5377060100816844e-05 0.01751686996595178 mean abs midpoint offset 0.02670951885207478 mean quarter gap 0.09302577346260713
+common_rz_plus 0.21856924237158865
+common_rz_minus 0.22951662793357325
+oracle_e_plus 0.0011707933693603473
+oracle_e_minus 0.0024784663638899836
+oracle_rz_plus 0.6427676542117662
+oracle_rz_minus 0.5278328363708155
+affine_true_e_plus 0.009825873793678701
+affine_true_e_minus 0.010413692489513404
+symmetric 1 n 32 avg minimax 0.0 min/max 0.0 0.0 mean abs midpoint offset 6.938893903907228e-18 mean quarter gap 0.09463315534423174
+common_rz_plus 1.9469206694622976e-32
+common_rz_minus 2.917110196761118e-32
+oracle_e_plus 1.2479260333235786e-10
+oracle_e_minus 1.0432323983593257e-10
+oracle_rz_plus 0.7120996084979578
+oracle_rz_minus 0.5295650900486041
+affine_true_e_plus 0.006926737784358734
+affine_true_e_minus 0.0069267377194048955
+[{'hypothesis': 'S1', 'value': 64, 'supported': 1}, {'hypothesis': 'S2a', 'value': 0.0, 'supported': 1}, {'hypothesis': 'S2b', 'value': 5.452251530497236e-31, 'supported': 1}, {'hypothesis': 'S2c', 'value': 3.5377060100816844e-05, 'supported': 1}, {'hypothesis': 'S3', 'value': np.float64(0.620832349273281), 'supported': 1}]

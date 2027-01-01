@@ -1,0 +1,6 @@
+wide: 1872 policy rows, elapsed=17.96s
+polarized: 1872 policy rows, elapsed=36.71s
+narrow: 1872 policy rows, elapsed=52.98s
+shifted: 1872 policy rows, elapsed=69.66s
+rows=7488, twins=48, known=192, training rows=1728, heldout outcomes=30670848, numpy=2.3.5, scipy=1.17.0, elapsed=69.72s
+PASS: endpoint policy identity, two-model minimax, CP-covered bounds, F constraints, counts

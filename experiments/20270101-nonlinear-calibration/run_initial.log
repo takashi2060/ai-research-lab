@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "experiment.py", line 208, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "experiment.py", line 185, in main
+    dt=float(np.sum(D*TT));FF=solve(L,H,point,D,dt+1e-10)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "experiment.py", line 121, in solve
+    assert np.max(np.abs(x.sum(axis=1)-P))<1e-8 and x.min()>-1e-10
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

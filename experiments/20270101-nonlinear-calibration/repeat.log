@@ -1,0 +1,8 @@
+results-narrow.csv: OK
+results-polarized.csv: OK
+results-shifted.csv: OK
+results-wide.csv: OK
+known.csv: OK
+twins.csv: OK
+policy_examples.csv: OK
+training.csv rows exactly match four family parts: 1728

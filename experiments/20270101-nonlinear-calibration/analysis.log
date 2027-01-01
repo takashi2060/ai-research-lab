@@ -1,0 +1,96 @@
+known nonlinear affine endpoint E 0.09228478414430717 oracle E 0.0008374538536242118 gap 0.09144733029068296
+twins minimax mean 0.11509804705185951 min 0.091943680275969 max 0.14617353379328152 mean separate plus/oracle 0.0018139075576042267 minus 0.0006984539032684071
+twins upper via affine P: 0.12054004899390436
+hypotheses [{'hypothesis': 'H1a', 'value': 0.091943680275969, 'threshold': '>1e-6', 'supported': 1}, {'hypothesis': 'H1b', 'value': 0, 'threshold': '=0', 'supported': 1}, {'hypothesis': 'H1c', 'value': 0, 'threshold': '=0 (asserted all endpoint P-identities in main)', 'supported': 1}, {'hypothesis': 'H2', 'value': 0.7961359110641797, 'threshold': '>=.20', 'supported': 1}, {'hypothesis': 'H3a', 'value': 0.9010416666666666, 'threshold': '>=.90', 'supported': 1}, {'hypothesis': 'H3b', 'value': 0, 'threshold': '=0', 'supported': 1}, {'hypothesis': 'H4', 'value': 0.011359622781435208, 'threshold': '>0', 'supported': 1}, {'hypothesis': 'H5a', 'value': 0, 'threshold': '=0', 'supported': 1}, {'hypothesis': 'H5b', 'value': 3.75994331537299, 'threshold': '>=1.30', 'supported': 1}, {'hypothesis': 'H5c', 'value': 0.013662739720735964, 'threshold': '>=0', 'supported': 1}, {'hypothesis': 'H6', 'value': 0.09144733029068296, 'threshold': '>=.03', 'supported': 1}]
+train {'budget': 192, 'design': 'endpoint', 'n': 192, 'covered': 188, 'coverage': 0.9791666666666666, 'fallback': 0, 'nonlinear_kappa_mae': 0.4836013948262067, 'affine_kappa_mae': 0.0, 'nonlinear_root_mae': 0.07708395577119355, 'width': 0.7050809727414862}
+train {'budget': 192, 'design': 'equal', 'n': 192, 'covered': 192, 'coverage': 1.0, 'fallback': 0, 'nonlinear_kappa_mae': 0.35762370912787383, 'affine_kappa_mae': 0.41015625, 'nonlinear_root_mae': 0.06213120738858343, 'width': 0.7317401712744435}
+train {'budget': 192, 'design': 'center', 'n': 192, 'covered': 190, 'coverage': 0.9895833333333334, 'fallback': 0, 'nonlinear_kappa_mae': 0.3405780035844568, 'affine_kappa_mae': 0.37500000000000006, 'nonlinear_root_mae': 0.060032828688716844, 'width': 0.7183776656826995}
+train {'budget': 768, 'design': 'endpoint', 'n': 192, 'covered': 184, 'coverage': 0.9583333333333334, 'fallback': 0, 'nonlinear_kappa_mae': 0.4836013948262067, 'affine_kappa_mae': 0.0, 'nonlinear_root_mae': 0.07064492659545625, 'width': 0.5030568830032963}
+train {'budget': 768, 'design': 'equal', 'n': 192, 'covered': 185, 'coverage': 0.9635416666666666, 'fallback': 0, 'nonlinear_kappa_mae': 0.2228407266434353, 'affine_kappa_mae': 0.2906087239583333, 'nonlinear_root_mae': 0.03223423396199895, 'width': 0.44306151317930603}
+train {'budget': 768, 'design': 'center', 'n': 192, 'covered': 175, 'coverage': 0.9114583333333334, 'fallback': 0, 'nonlinear_kappa_mae': 0.20447031035302005, 'affine_kappa_mae': 0.2578125, 'nonlinear_root_mae': 0.029310019047552593, 'width': 0.4236284990616083}
+train {'budget': 3072, 'design': 'endpoint', 'n': 192, 'covered': 180, 'coverage': 0.9375, 'fallback': 0, 'nonlinear_kappa_mae': 0.4836013948262067, 'affine_kappa_mae': 0.0, 'nonlinear_root_mae': 0.06992276748630721, 'width': 0.3817133154088519}
+train {'budget': 3072, 'design': 'equal', 'n': 192, 'covered': 173, 'coverage': 0.9010416666666666, 'fallback': 0, 'nonlinear_kappa_mae': 0.122701509380682, 'affine_kappa_mae': 0.1533203125, 'nonlinear_root_mae': 0.016969698435709155, 'width': 0.23974048329387612}
+train {'budget': 3072, 'design': 'center', 'n': 192, 'covered': 184, 'coverage': 0.9583333333333334, 'fallback': 0, 'nonlinear_kappa_mae': 0.11134188659924679, 'affine_kappa_mae': 0.13259548611111113, 'nonlinear_root_mae': 0.014330550351796707, 'width': 0.22412794452896587}
+nonlinear 192 endpoint P e=0.111049 est_e=0.000100 u=0.415824 rz=0.523387 rtheta=0.525338 brier=0.251539 hold_e=0.112646 A_bad 0
+nonlinear 192 endpoint R e=0.095305 est_e=0.018016 u=0.375810 rz=0.119118 rtheta=0.074764 brier=0.249598 hold_e=0.095802 A_bad 0
+nonlinear 192 endpoint T e=0.100872 est_e=0.008988 u=0.395803 rz=0.283283 rtheta=0.268717 brier=0.250568 hold_e=0.101433 A_bad 0
+nonlinear 192 endpoint F e=0.099175 est_e=0.029823 u=0.378040 rz=0.355824 rtheta=0.272791 brier=0.248558 hold_e=0.100330 A_bad 0
+nonlinear 192 endpoint A e=0.093861 est_e=0.011982 u=0.381902 rz=0.116391 rtheta=0.080705 brier=0.249684 hold_e=0.094525 A_bad 0
+nonlinear 192 equal P e=0.088886 est_e=0.000000 u=0.445296 rz=0.618500 rtheta=0.553387 brier=0.253166 hold_e=0.090777 A_bad 
+nonlinear 192 equal R e=0.067432 est_e=0.045712 u=0.363173 rz=0.121081 rtheta=0.081349 brier=0.246730 hold_e=0.068138 A_bad 
+nonlinear 192 equal T e=0.076442 est_e=0.022856 u=0.404232 rz=0.338383 rtheta=0.283515 brier=0.249948 hold_e=0.078353 A_bad 
+nonlinear 192 equal F e=0.075223 est_e=0.071479 u=0.369409 rz=0.455256 rtheta=0.362914 brier=0.245423 hold_e=0.076108 A_bad 
+nonlinear 192 center P e=0.084201 est_e=0.000000 u=0.410261 rz=0.600226 rtheta=0.533016 brier=0.251967 hold_e=0.085567 A_bad 
+nonlinear 192 center R e=0.050546 est_e=0.031781 u=0.341146 rz=0.127186 rtheta=0.124616 brier=0.246081 hold_e=0.050780 A_bad 
+nonlinear 192 center T e=0.064890 est_e=0.015891 u=0.375704 rz=0.324580 rtheta=0.276607 brier=0.249024 hold_e=0.066211 A_bad 
+nonlinear 192 center F e=0.056076 est_e=0.050945 u=0.346361 rz=0.404807 rtheta=0.343010 brier=0.244873 hold_e=0.057575 A_bad 
+nonlinear 768 endpoint P e=0.099337 est_e=0.000562 u=0.300909 rz=0.500406 rtheta=0.484706 brier=0.247456 hold_e=0.100088 A_bad 8
+nonlinear 768 endpoint R e=0.092606 est_e=0.007346 u=0.284683 rz=0.139311 rtheta=0.074967 brier=0.249370 hold_e=0.092808 A_bad 16
+nonlinear 768 endpoint T e=0.094289 est_e=0.003874 u=0.292793 rz=0.299915 rtheta=0.254774 brier=0.248413 hold_e=0.095402 A_bad 12
+nonlinear 768 endpoint F e=0.094421 est_e=0.010965 u=0.285454 rz=0.316151 rtheta=0.190499 brier=0.248164 hold_e=0.094696 A_bad 8
+nonlinear 768 endpoint A e=0.091584 est_e=0.002853 u=0.288294 rz=0.099743 rtheta=0.063644 brier=0.249561 hold_e=0.091425 A_bad 22
+nonlinear 768 equal P e=0.040104 est_e=0.000083 u=0.252859 rz=0.639354 rtheta=0.502928 brier=0.243989 hold_e=0.040997 A_bad 
+nonlinear 768 equal R e=0.038873 est_e=0.020651 u=0.216883 rz=0.189161 rtheta=0.147045 brier=0.245304 hold_e=0.039939 A_bad 
+nonlinear 768 equal T e=0.038129 est_e=0.010367 u=0.234871 rz=0.387556 rtheta=0.278601 brier=0.244646 hold_e=0.040230 A_bad 
+nonlinear 768 equal F e=0.040215 est_e=0.024897 u=0.219197 rz=0.418547 rtheta=0.285590 brier=0.243940 hold_e=0.041152 A_bad 
+nonlinear 768 center P e=0.035353 est_e=0.000079 u=0.221894 rz=0.646673 rtheta=0.484310 brier=0.243348 hold_e=0.036777 A_bad 
+nonlinear 768 center R e=0.027764 est_e=0.013274 u=0.194968 rz=0.211843 rtheta=0.143342 brier=0.245563 hold_e=0.029052 A_bad 
+nonlinear 768 center T e=0.030421 est_e=0.006677 u=0.208424 rz=0.409331 rtheta=0.271817 brier=0.244455 hold_e=0.032233 A_bad 
+nonlinear 768 center F e=0.029505 est_e=0.016180 u=0.197555 rz=0.415027 rtheta=0.265388 brier=0.244244 hold_e=0.030622 A_bad 
+nonlinear 3072 endpoint P e=0.093730 est_e=0.001364 u=0.233045 rz=0.454911 rtheta=0.442191 brier=0.246775 hold_e=0.093143 A_bad 104
+nonlinear 3072 endpoint R e=0.093181 est_e=0.005424 u=0.227447 rz=0.311062 rtheta=0.172178 brier=0.247943 hold_e=0.093280 A_bad 96
+nonlinear 3072 endpoint T e=0.092186 est_e=0.003394 u=0.230246 rz=0.373767 rtheta=0.298579 brier=0.247359 hold_e=0.092139 A_bad 96
+nonlinear 3072 endpoint F e=0.093913 est_e=0.006305 u=0.227592 rz=0.389645 rtheta=0.264761 brier=0.247272 hold_e=0.093624 A_bad 98
+nonlinear 3072 endpoint A e=0.090737 est_e=0.001893 u=0.228991 rz=0.115734 rtheta=0.075593 brier=0.249410 hold_e=0.090943 A_bad 100
+nonlinear 3072 equal P e=0.019108 est_e=0.000462 u=0.130328 rz=0.681988 rtheta=0.503568 brier=0.242347 hold_e=0.020491 A_bad 
+nonlinear 3072 equal R e=0.017053 est_e=0.008263 u=0.117213 rz=0.258698 rtheta=0.143236 brier=0.245092 hold_e=0.018819 A_bad 
+nonlinear 3072 equal T e=0.017276 est_e=0.004305 u=0.123730 rz=0.461604 rtheta=0.294353 brier=0.243720 hold_e=0.020138 A_bad 
+nonlinear 3072 equal F e=0.017338 est_e=0.009024 u=0.118368 rz=0.481436 rtheta=0.283410 brier=0.243469 hold_e=0.020131 A_bad 
+nonlinear 3072 center P e=0.015954 est_e=0.000555 u=0.112984 rz=0.682882 rtheta=0.474925 brier=0.242141 hold_e=0.018932 A_bad 
+nonlinear 3072 center R e=0.013199 est_e=0.005095 u=0.102581 rz=0.238963 rtheta=0.156112 brier=0.245366 hold_e=0.016232 A_bad 
+nonlinear 3072 center T e=0.013907 est_e=0.002799 u=0.107770 rz=0.455188 rtheta=0.290070 brier=0.243754 hold_e=0.017932 A_bad 
+nonlinear 3072 center F e=0.013872 est_e=0.005580 u=0.104138 rz=0.459967 rtheta=0.281211 brier=0.243770 hold_e=0.017640 A_bad 
+affine 192 endpoint P e=0.050732 est_e=0.000100 u=0.415824 rz=0.553384 rtheta=0.525338 brier=0.251696 hold_e=0.054318 A_bad 0
+affine 192 endpoint R e=0.022712 est_e=0.018016 u=0.375810 rz=0.126664 rtheta=0.074764 brier=0.249596 hold_e=0.023934 A_bad 0
+affine 192 endpoint T e=0.035000 est_e=0.008988 u=0.395803 rz=0.312298 rtheta=0.268717 brier=0.250646 hold_e=0.036769 A_bad 0
+affine 192 endpoint F e=0.032932 est_e=0.029823 u=0.378040 rz=0.417756 rtheta=0.272791 brier=0.248620 hold_e=0.034725 A_bad 0
+affine 192 endpoint A e=0.020941 est_e=0.011982 u=0.381902 rz=0.129945 rtheta=0.080705 brier=0.249716 hold_e=0.022380 A_bad 0
+affine 192 equal P e=0.096520 est_e=0.000000 u=0.451529 rz=0.566755 rtheta=0.545186 brier=0.260235 hold_e=0.098584 A_bad 
+affine 192 equal R e=0.028301 est_e=0.035302 u=0.372369 rz=0.086966 rtheta=0.093687 brier=0.249988 hold_e=0.029106 A_bad 
+affine 192 equal T e=0.061207 est_e=0.017651 u=0.411949 rz=0.299076 rtheta=0.279029 brier=0.255112 hold_e=0.063367 A_bad 
+affine 192 equal F e=0.043126 est_e=0.064889 u=0.378427 rz=0.429426 rtheta=0.352579 brier=0.249310 hold_e=0.042510 A_bad 
+affine 192 center P e=0.085696 est_e=0.000000 u=0.415293 rz=0.587578 rtheta=0.547841 brier=0.258204 hold_e=0.086055 A_bad 
+affine 192 center R e=0.030290 est_e=0.028511 u=0.349199 rz=0.079481 rtheta=0.084124 brier=0.250347 hold_e=0.032680 A_bad 
+affine 192 center T e=0.056697 est_e=0.014256 u=0.382246 rz=0.294127 rtheta=0.272313 brier=0.254276 hold_e=0.058968 A_bad 
+affine 192 center F e=0.038385 est_e=0.047275 u=0.355172 rz=0.369459 rtheta=0.312021 brier=0.249876 hold_e=0.040506 A_bad 
+affine 768 endpoint P e=0.021086 est_e=0.000562 u=0.300909 rz=0.582947 rtheta=0.484706 brier=0.247610 hold_e=0.024052 A_bad 0
+affine 768 endpoint R e=0.014163 est_e=0.007346 u=0.284683 rz=0.161402 rtheta=0.074967 brier=0.249423 hold_e=0.015085 A_bad 0
+affine 768 endpoint T e=0.016929 est_e=0.003874 u=0.292793 rz=0.359480 rtheta=0.254774 brier=0.248516 hold_e=0.019713 A_bad 0
+affine 768 endpoint F e=0.018916 est_e=0.010965 u=0.285454 rz=0.378582 rtheta=0.190499 brier=0.248221 hold_e=0.020998 A_bad 0
+affine 768 endpoint A e=0.013535 est_e=0.002853 u=0.288294 rz=0.120603 rtheta=0.063644 brier=0.249614 hold_e=0.014980 A_bad 0
+affine 768 equal P e=0.047303 est_e=0.000000 u=0.262359 rz=0.549861 rtheta=0.518507 brier=0.250204 hold_e=0.048923 A_bad 
+affine 768 equal R e=0.024269 est_e=0.010106 u=0.235931 rz=0.083826 rtheta=0.098412 brier=0.250205 hold_e=0.025957 A_bad 
+affine 768 equal T e=0.034676 est_e=0.005053 u=0.249145 rz=0.289223 rtheta=0.270948 brier=0.250205 hold_e=0.036195 A_bad 
+affine 768 equal F e=0.027574 est_e=0.013981 u=0.238063 rz=0.316851 rtheta=0.257860 brier=0.249302 hold_e=0.029543 A_bad 
+affine 768 center P e=0.036625 est_e=0.000062 u=0.224397 rz=0.562087 rtheta=0.496197 brier=0.248959 hold_e=0.038599 A_bad 
+affine 768 center R e=0.024420 est_e=0.006917 u=0.203761 rz=0.082659 rtheta=0.122209 brier=0.250360 hold_e=0.026837 A_bad 
+affine 768 center T e=0.029567 est_e=0.003489 u=0.214079 rz=0.294931 rtheta=0.279468 brier=0.249660 hold_e=0.032270 A_bad 
+affine 768 center F e=0.027582 est_e=0.008814 u=0.206556 rz=0.300909 rtheta=0.254203 brier=0.249471 hold_e=0.029394 A_bad 
+affine 3072 endpoint P e=0.009623 est_e=0.001364 u=0.233045 rz=0.565389 rtheta=0.442191 brier=0.246887 hold_e=0.014694 A_bad 0
+affine 3072 endpoint R e=0.010225 est_e=0.005424 u=0.227447 rz=0.392951 rtheta=0.172178 brier=0.248096 hold_e=0.013911 A_bad 0
+affine 3072 endpoint T e=0.009461 est_e=0.003394 u=0.230246 rz=0.475938 rtheta=0.298579 brier=0.247491 hold_e=0.015181 A_bad 0
+affine 3072 endpoint F e=0.010774 est_e=0.006305 u=0.227592 rz=0.492655 rtheta=0.264761 brier=0.247368 hold_e=0.014569 A_bad 0
+affine 3072 endpoint A e=0.008498 est_e=0.001893 u=0.228991 rz=0.168482 rtheta=0.075593 brier=0.249447 hold_e=0.012480 A_bad 0
+affine 3072 equal P e=0.024135 est_e=0.000722 u=0.134972 rz=0.602262 rtheta=0.514548 brier=0.247696 hold_e=0.025750 A_bad 
+affine 3072 equal R e=0.016152 est_e=0.002221 u=0.127889 rz=0.120488 rtheta=0.135069 brier=0.249863 hold_e=0.017771 A_bad 
+affine 3072 equal T e=0.019541 est_e=0.001472 u=0.131431 rz=0.344633 rtheta=0.300894 brier=0.248779 hold_e=0.022174 A_bad 
+affine 3072 equal F e=0.018430 est_e=0.002924 u=0.129164 rz=0.338318 rtheta=0.262991 brier=0.248638 hold_e=0.020206 A_bad 
+affine 3072 center P e=0.017723 est_e=0.000921 u=0.113096 rz=0.603717 rtheta=0.499287 brier=0.247358 hold_e=0.019747 A_bad 
+affine 3072 center R e=0.013214 est_e=0.001689 u=0.106487 rz=0.139867 rtheta=0.144380 brier=0.249726 hold_e=0.014866 A_bad 
+affine 3072 center T e=0.015130 est_e=0.001305 u=0.109792 rz=0.365140 rtheta=0.308051 brier=0.248542 hold_e=0.018639 A_bad 
+affine 3072 center F e=0.014572 est_e=0.002081 u=0.108079 rz=0.360794 rtheta=0.244704 brier=0.248548 hold_e=0.016845 A_bad 
+H2 E(endpoint P)-E(equal P) (0.07462157155929235, [0.07095998760031594, 0.07823047904381183])
+H5 E(P)-E(F) at B192 equal (0.01366273972073597, [0.007372742795668459, 0.020005017490982834])
+F vs T B192 equal E diff 0.0012186109809821238 Rz diff 0.11687275206864878
+covered bound violations 0 all bound violations 0 F max U diff 5.840314343252828e-10
+heldout MAE E/Brier 0.00583694178425494 0.0006723573965472703
