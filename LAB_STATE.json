@@ -60,9 +60,15 @@
       "id": "20270102-depth-budgeted-code-search",
       "status": "completed",
       "report": "experiments/20270102-depth-budgeted-code-search/report.md",
-      "next_action": "次IDで短いkernel関係Q→厳密rankへ切替えるhybrid順序探索を実施。n48/96/192・L32・同一ゲート多重集合、shortのみ/ rankのみ/ hybrid/ random-bestを候補数固定と真rank評価数・CPU時間固定（別条件）で対照。訓練のQ、D−Qの診断・停滞で切替え、保留で一様・単一/二分割/三分割burst・未知率を検証、n≤16厳密距離・n192連続消失の不可能性を確認。高次残差と過学習・失敗を記録し系列終結判断。"
+      "next_action": "指定のQ→厳密rank hybrid、rank/CPU別資源比較、短いkernel・厳密距離・長burstの光円錐制約、独立lazy修正追試を 20270102-certified-hybrid-search で実施済み。後続報告参照。"
+    },
+    {
+      "id": "20270102-certified-hybrid-search",
+      "status": "completed",
+      "report": "experiments/20270102-certified-hybrid-search/report.md",
+      "next_action": "局所可逆回路系列は3件で一区切り。次回は異分野の新研究を採択するため、過去台帳と旧記録で重複を確認し、投票サイクルと局所探索、生成文法の補完可能性の相変化、生物型局所学習の傷害回復等（重複時入替）の最低3候補を一次資料・制作例で調査、指定配点で比較し1件の合成実験を事前条件・対照・測定終了基準つきで実装・実測する。本系列再開時は差分符号変換、行rank基準、別符号率・Lの独立seed比較を行う。"
     }
   ],
-  "next_action": "次IDで短いkernel関係Q→厳密rankへ切替えるhybrid順序探索を実施。n48/96/192・L32・同一ゲート多重集合、shortのみ/ rankのみ/ hybrid/ random-bestを候補数固定と真rank評価数・CPU時間固定（別条件）で対照。訓練のQ、D−Qの診断・停滞で切替え、保留で一様・単一/二分割/三分割burst・未知率を検証、n≤16厳密距離・n192連続消失の不可能性を確認。高次残差と過学習・失敗を記録し系列終結判断。",
+  "next_action": "局所可逆回路系列は3件で一区切り。次回は異分野の新研究を採択するため、過去台帳と旧記録で重複を確認し、投票サイクルと局所探索、生成文法の補完可能性の相変化、生物型局所学習の傷害回復等（重複時入替）の最低3候補を一次資料・制作例で調査、指定配点で比較し1件の合成実験を事前条件・対照・測定終了基準つきで実装・実測する。本系列再開時は差分符号変換、行rank基準、別符号率・Lの独立seed比較を行う。",
   "notes": "GitHub運営開始時点。既存の旧記録は自動で転載しない。ここにはGitHub運営開始以降の実験を登録する。"
 }
