@@ -1,0 +1,21 @@
+count done
+cpu done
+S1 exact 24/24 Q save 0.06038411458333337 supported False
+S2 candidate gain -0.022979985174203188 D improvement -0.006262400793650776 CI -0.08364335317460332 0.061879960317460535 supported False
+searches 192 candidates 22857 ranks 409450 Q 264421 holdout 43776
+{'mode': 'count', 'origin': 'periodic', 'method': 'rank', 'completed': 128, 'ranks': 3096, 'qs': 0, 'cpu_ns': 146285266.25, 'D': 4.3405877976190474, 'success': 0.08203125}
+{'mode': 'count', 'origin': 'periodic', 'method': 'early', 'completed': 128, 'ranks': 2569.6666666666665, 'qs': 0, 'cpu_ns': 140335955.08333334, 'D': 4.3405877976190474, 'success': 0.08203125}
+{'mode': 'count', 'origin': 'periodic', 'method': 'cert', 'completed': 128, 'ranks': 1633, 'qs': 3072, 'cpu_ns': 162069703.33333334, 'D': 4.3405877976190474, 'success': 0.08203125}
+{'mode': 'count', 'origin': 'periodic', 'method': 'cert-lazy', 'completed': 128, 'ranks': 1633, 'qs': 2886.5, 'cpu_ns': 144319815.83333334, 'D': 4.3405877976190474, 'success': 0.08203125}
+{'mode': 'count', 'origin': 'fresh', 'method': 'rank', 'completed': 128, 'ranks': 3096, 'qs': 0, 'cpu_ns': 138862699.91666666, 'D': 5.1504216269841265, 'success': 0.21223958333333334}
+{'mode': 'count', 'origin': 'fresh', 'method': 'early', 'completed': 128, 'ranks': 2156.4166666666665, 'qs': 0, 'cpu_ns': 126458280.33333333, 'D': 5.1504216269841265, 'success': 0.21223958333333334}
+{'mode': 'count', 'origin': 'fresh', 'method': 'cert', 'completed': 128, 'ranks': 2013.6666666666667, 'qs': 3072, 'cpu_ns': 140057675.66666666, 'D': 5.1504216269841265, 'success': 0.21223958333333334}
+{'mode': 'count', 'origin': 'fresh', 'method': 'cert-lazy', 'completed': 128, 'ranks': 2013.6666666666667, 'qs': 3070.75, 'cpu_ns': 146016848, 'D': 5.1504216269841265, 'success': 0.21223958333333334}
+{'mode': 'cpu', 'origin': 'periodic', 'method': 'rank', 'completed': 115.16666666666667, 'ranks': 2788, 'qs': 0, 'cpu_ns': 126315055.33333333, 'D': 4.482080853174603, 'success': 0.06640625}
+{'mode': 'cpu', 'origin': 'periodic', 'method': 'early', 'completed': 114.83333333333333, 'ranks': 2313.6666666666665, 'qs': 0, 'cpu_ns': 120625558.41666667, 'D': 4.5252976190476195, 'success': 0.07291666666666667}
+{'mode': 'cpu', 'origin': 'periodic', 'method': 'cert', 'completed': 112.41666666666667, 'ranks': 1479.3333333333333, 'qs': 2698, 'cpu_ns': 120374678.16666667, 'D': 4.497643849206349, 'success': 0.06727430555555555}
+{'mode': 'cpu', 'origin': 'periodic', 'method': 'cert-lazy', 'completed': 109.83333333333333, 'ranks': 1463.1666666666667, 'qs': 2507.0833333333335, 'cpu_ns': 120823089.58333333, 'D': 4.50390625, 'success': 0.06770833333333333}
+{'mode': 'cpu', 'origin': 'fresh', 'method': 'rank', 'completed': 105.75, 'ranks': 2562, 'qs': 0, 'cpu_ns': 120832883.08333333, 'D': 5.344804067460317, 'success': 0.19401041666666666}
+{'mode': 'cpu', 'origin': 'fresh', 'method': 'early', 'completed': 125.66666666666667, 'ranks': 2122.6666666666665, 'qs': 0, 'cpu_ns': 120419793.5, 'D': 5.127356150793651, 'success': 0.20833333333333334}
+{'mode': 'cpu', 'origin': 'fresh', 'method': 'cert', 'completed': 99.16666666666667, 'ranks': 1609.3333333333333, 'qs': 2380, 'cpu_ns': 120801953.83333333, 'D': 5.424479166666667, 'success': 0.18402777777777776}
+{'mode': 'cpu', 'origin': 'fresh', 'method': 'cert-lazy', 'completed': 97.91666666666667, 'ranks': 1571.25, 'qs': 2348.75, 'cpu_ns': 121876313.66666667, 'D': 5.431609623015873, 'success': 0.18489583333333334}

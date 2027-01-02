@@ -1,0 +1,43 @@
+searches 1296 completed candidates 199946 ranks 2280519 Q 2983920
+heldout excluding burst_all 979776 burst_all incl train 145152
+small 384 masks 1625280 d2>d 147 Q0 witness 201
+H1..H5 [{'hypothesis': 'H1', 'effect': 0.4629091300602929, 'lower95': '', 'upper95': '', 'supported': True, 'detail': '72/72 exact trajectories; rank reduction'}, {'hypothesis': 'H2', 'effect': 0.02300347222222232, 'lower95': -0.0226314484126983, 'upper95': 0.07979910714285728, 'supported': False, 'detail': 'held-out mean D improvement in bits'}, {'hypothesis': 'H3', 'effect': 0.4428943452380953, 'lower95': 0.35472470238095233, 'upper95': 0.5396825396825395, 'supported': True, 'detail': 'held-out mean D improvement in bits'}, {'hypothesis': 'H4', 'effect': 0.21918402777777776, 'lower95': 0.12297453703703703, 'upper95': 0.3049768518518518, 'supported': True, 'detail': 'held-out mean D improvement in bits'}, {'hypothesis': 'H5', 'effect': 0.35747204479732875, 'lower95': '', 'upper95': '', 'supported': False, 'detail': 'Q/rank median micro cost'}]
+96 count periodic
+rank completed=128.000 ranks=3096.000 qs=0.000 cpu_ms=272.668 D=4.453 success=0.071 gap=0.289 false_rate=0.027
+early completed=128.000 ranks=2587.833 qs=0.000 cpu_ms=271.161 D=4.453 success=0.071 gap=0.289 false_rate=0.027
+cert completed=128.000 ranks=1662.833 qs=3072.000 cpu_ms=284.976 D=4.453 success=0.071 gap=0.289 false_rate=0.027
+short completed=128.000 ranks=0.000 qs=3096.000 cpu_ms=228.756 D=4.548 success=0.066 gap=0.512 false_rate=0.040
+switch completed=128.000 ranks=1449.000 qs=3096.000 cpu_ms=288.615 D=4.412 success=0.076 gap=0.309 false_rate=0.030
+random-best completed=128.000 ranks=3096.000 qs=0.000 cpu_ms=254.027 D=6.077 success=0.030 gap=0.440 false_rate=0.016
+96 rankcap periodic
+rank completed=63.000 ranks=1536.000 qs=0.000 cpu_ms=80.895 D=5.126 success=0.042 gap=0.321 false_rate=0.027
+early completed=69.833 ranks=1536.000 qs=0.000 cpu_ms=85.104 D=5.060 success=0.048 gap=0.312 false_rate=0.031
+cert completed=116.750 ranks=1536.000 qs=2826.000 cpu_ms=149.274 D=4.617 success=0.060 gap=0.294 false_rate=0.028
+short completed=512.000 ranks=0.000 qs=12312.000 cpu_ms=548.500 D=3.609 success=0.147 gap=0.586 false_rate=0.039
+switch completed=146.333 ranks=1536.000 qs=3560.000 cpu_ms=179.073 D=4.416 success=0.079 gap=0.340 false_rate=0.033
+random-best completed=63.000 ranks=1536.000 qs=0.000 cpu_ms=77.445 D=6.220 success=0.024 gap=0.418 false_rate=0.015
+96 cpu periodic
+rank completed=121.833 ranks=2948.000 qs=0.000 cpu_ms=120.734 D=4.502 success=0.065 gap=0.295 false_rate=0.027
+early completed=127.833 ranks=2578.000 qs=0.000 cpu_ms=120.588 D=4.425 success=0.069 gap=0.277 false_rate=0.027
+cert completed=121.000 ranks=1596.167 qs=2904.000 cpu_ms=120.481 D=4.479 success=0.065 gap=0.299 false_rate=0.029
+short completed=134.917 ranks=0.000 qs=3262.000 cpu_ms=120.770 D=4.494 success=0.067 gap=0.479 false_rate=0.038
+switch completed=120.167 ranks=1375.583 qs=2908.000 cpu_ms=120.685 D=4.442 success=0.074 gap=0.316 false_rate=0.031
+random-best completed=119.917 ranks=2902.000 qs=0.000 cpu_ms=120.588 D=6.220 success=0.024 gap=0.418 false_rate=0.015
+48 count fresh
+rank completed=128.000 ranks=3096.000 qs=0.000 cpu_ms=176.789 D=0.584 success=0.636 gap=0.284 false_rate=0.154
+early completed=128.000 ranks=1707.750 qs=0.000 cpu_ms=138.610 D=0.584 success=0.636 gap=0.284 false_rate=0.154
+cert completed=128.000 ranks=1399.250 qs=3072.000 cpu_ms=162.022 D=0.584 success=0.636 gap=0.284 false_rate=0.154
+short completed=128.000 ranks=0.000 qs=3096.000 cpu_ms=124.678 D=0.815 success=0.538 gap=0.614 false_rate=0.315
+switch completed=128.000 ranks=1320.167 qs=3096.000 cpu_ms=152.389 D=0.596 success=0.627 gap=0.305 false_rate=0.163
+random-best completed=128.000 ranks=3096.000 qs=0.000 cpu_ms=159.176 D=1.003 success=0.482 gap=0.438 false_rate=0.160
+192 cpu periodic
+rank completed=59.250 ranks=1446.000 qs=0.000 cpu_ms=121.035 D=15.411 success=0.001 gap=0.521 false_rate=0.002
+early completed=53.667 ranks=1287.917 qs=0.000 cpu_ms=123.585 D=15.554 success=0.001 gap=0.546 false_rate=0.002
+cert completed=49.000 ranks=1066.833 qs=1176.000 cpu_ms=121.129 D=15.569 success=0.001 gap=0.542 false_rate=0.001
+short completed=62.083 ranks=0.000 qs=1514.000 cpu_ms=120.912 D=15.496 success=0.001 gap=0.685 false_rate=0.005
+switch completed=50.500 ranks=1070.667 qs=1236.000 cpu_ms=127.636 D=15.574 success=0.000 gap=0.548 false_rate=0.001
+random-best completed=56.167 ranks=1372.000 qs=0.000 cpu_ms=120.927 D=16.764 success=0.000 gap=0.739 false_rate=0.001
+micro [{'n': 48, 'Q': 2160.478125, 'rank': 6138.036197916666, 'encode_cols': 276728.825, 'Q_over_rank': 0.35198197849228974}, {'n': 96, 'Q': 3977.0471354166666, 'rank': 11125.47734375, 'encode_cols': 582657.725, 'Q_over_rank': 0.35747204479732875}, {'n': 192, 'Q': 10453.0859375, 'rank': 19062.947135416667, 'encode_cols': 1254048.2125, 'Q_over_rank': 0.5483457444037823}]
+switch reasons (all) {'residual': 189, 'stall': 12, '64cap': 15, '': 0}
+cpu max overshoot ms 74.58243300000001
+all main rank equality validated

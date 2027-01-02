@@ -1,0 +1,6 @@
+hypothesis,effect,lower95,upper95,supported,detail
+H1,0.4629091300602929,,,True,72/72 exact trajectories; rank reduction
+H2,0.02300347222222232,-0.0226314484126983,0.07979910714285728,False,held-out mean D improvement in bits
+H3,0.4428943452380953,0.35472470238095233,0.5396825396825395,True,held-out mean D improvement in bits
+H4,0.21918402777777776,0.12297453703703703,0.3049768518518518,True,held-out mean D improvement in bits
+H5,0.35747204479732875,,,False,Q/rank median micro cost

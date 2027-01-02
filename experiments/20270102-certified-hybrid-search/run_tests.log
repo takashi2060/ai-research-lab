@@ -1,0 +1,13 @@
+test_bound_exhaustive (__main__.TestSearch.test_bound_exhaustive) ... ok
+test_budget (__main__.TestSearch.test_budget) ... ok
+test_exact_distance (__main__.TestSearch.test_exact_distance) ... ok
+test_exact_prune (__main__.TestSearch.test_exact_prune) ... ok
+test_geometry (__main__.TestSearch.test_geometry) ... ok
+test_light_cone (__main__.TestSearch.test_light_cone) ... ok
+test_row_column_rank (__main__.TestSearch.test_row_column_rank) ... ok
+test_search_equal (__main__.TestSearch.test_search_equal) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.888s
+
+OK

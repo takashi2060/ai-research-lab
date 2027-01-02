@@ -1,0 +1,13 @@
+main 48 count searches 24 candidates 3072 rank calls 41532 Q calls 37056 heldout 14688
+48 count replayed 24 searches, identical traces, states and heldout
+main 96 count searches 24 candidates 3072 rank calls 48893 Q calls 37056 heldout 19296
+96 count replayed 24 searches, identical traces, states and heldout
+main 192 count searches 24 candidates 3072 rank calls 54185 Q calls 37056 heldout 28512
+192 count replayed 24 searches, identical traces, states and heldout
+main 48 rankcap searches 24 candidates 5213 rank calls 30607 Q calls 103296 heldout 14688
+48 rankcap replayed 24 searches, identical traces, states and heldout
+main 96 rankcap searches 24 candidates 3709 rank calls 30720 Q calls 69792 heldout 19296
+96 rankcap replayed 24 searches, identical traces, states and heldout
+main 192 rankcap searches 24 candidates 3439 rank calls 30720 Q calls 64224 heldout 28512
+192 rankcap replayed 24 searches, identical traces, states and heldout
+144 deterministic paired searches reproduced; CPU timings excluded

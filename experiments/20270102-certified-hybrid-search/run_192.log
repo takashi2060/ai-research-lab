@@ -1,0 +1,9 @@
+192 count seed 503 done
+192 count seed 507 done
+192 count seed 511 done
+main 192 count searches 144 candidates 18432 rank calls 331383 Q calls 222336 heldout 171072
+192 rankcap seed 503 done
+192 rankcap seed 507 done
+192 rankcap seed 511 done
+main 192 rankcap searches 144 candidates 20564 rank calls 184320 Q calls 383640 heldout 171072
+seconds 155.99077950600008

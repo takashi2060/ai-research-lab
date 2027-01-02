@@ -1,0 +1,13 @@
+48 cpu seed 503 done
+48 cpu seed 507 done
+48 cpu seed 511 done
+main 48 cpu searches 144 candidates 42470 rank calls 446444 Q calls 533424 heldout 88128
+96 cpu seed 503 done
+96 cpu seed 507 done
+96 cpu seed 511 done
+main 96 cpu searches 144 candidates 18007 rank calls 275324 Q calls 221328 heldout 115776
+192 cpu seed 503 done
+192 cpu seed 507 done
+192 cpu seed 511 done
+main 192 cpu searches 144 candidates 8030 rank calls 147785 Q calls 94680 heldout 171072
+seconds 87.48101230700013
