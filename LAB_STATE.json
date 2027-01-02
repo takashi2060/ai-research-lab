@@ -54,9 +54,15 @@
       "id": "20270102-order-as-code",
       "status": "completed",
       "report": "experiments/20270102-order-as-code/report.md",
-      "next_action": "同一ゲート多重集合を保った順序探索を新IDで実施。n48/96/192の実効並列depthを評価し同depth帯の周期/非周期を比較、n≤16で厳密最小距離を列挙。列重み最大化・局所rank欠損最小化・ランダム探索・periodicを同じ候補評価予算/深さ制限で比較、未見一様・全burst・二分割burstと未知消失率で検証する。"
+      "next_action": "深さ帯比較・厳密32層の順序学習・小型距離の全列挙・未見消失の評価を20270102-depth-budgeted-code-searchで実施済み。後続報告参照。"
+    },
+    {
+      "id": "20270102-depth-budgeted-code-search",
+      "status": "completed",
+      "report": "experiments/20270102-depth-budgeted-code-search/report.md",
+      "next_action": "次IDで短いkernel関係Q→厳密rankへ切替えるhybrid順序探索を実施。n48/96/192・L32・同一ゲート多重集合、shortのみ/ rankのみ/ hybrid/ random-bestを候補数固定と真rank評価数・CPU時間固定（別条件）で対照。訓練のQ、D−Qの診断・停滞で切替え、保留で一様・単一/二分割/三分割burst・未知率を検証、n≤16厳密距離・n192連続消失の不可能性を確認。高次残差と過学習・失敗を記録し系列終結判断。"
     }
   ],
-  "next_action": "同一ゲート多重集合を保った順序探索を新IDで実施。n48/96/192の実効並列depthを評価し同depth帯の周期/非周期を比較、n≤16で厳密最小距離を列挙。列重み最大化・局所rank欠損最小化・ランダム探索・periodicを同じ候補評価予算/深さ制限で比較、未見一様・全burst・二分割burstと未知消失率で検証する。",
+  "next_action": "次IDで短いkernel関係Q→厳密rankへ切替えるhybrid順序探索を実施。n48/96/192・L32・同一ゲート多重集合、shortのみ/ rankのみ/ hybrid/ random-bestを候補数固定と真rank評価数・CPU時間固定（別条件）で対照。訓練のQ、D−Qの診断・停滞で切替え、保留で一様・単一/二分割/三分割burst・未知率を検証、n≤16厳密距離・n192連続消失の不可能性を確認。高次残差と過学習・失敗を記録し系列終結判断。",
   "notes": "GitHub運営開始時点。既存の旧記録は自動で転載しない。ここにはGitHub運営開始以降の実験を登録する。"
 }
