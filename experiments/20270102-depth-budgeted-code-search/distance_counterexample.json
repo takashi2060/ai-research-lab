@@ -1,0 +1,33 @@
+{
+  "n": 12,
+  "r": 4,
+  "seed": 309,
+  "method": "fresh",
+  "d": 1,
+  "d2": 4,
+  "input_witness": 59,
+  "input_weight": 5,
+  "erase_mask": "0x80",
+  "Q": 0,
+  "D": 1,
+  "orientation": [
+    "0x25a",
+    "0xf03",
+    "0xfb4",
+    "0x331"
+  ],
+  "generator_rows": [
+    "0x3a",
+    "0x25",
+    "0x30",
+    "0xe",
+    "0x2b",
+    "0x39",
+    "0xd",
+    "0x17",
+    "0x16",
+    "0x7",
+    "0x37",
+    "0x3a"
+  ]
+}

@@ -1,0 +1,79 @@
+A 48 free fresh burst depth 58.33 (54..67) full 0.0 def 4.355 w 9.74
+A 48 free fresh uniform depth 58.33 (54..67) full 0.48003 def 0.674 w 9.74
+A 48 free periodic burst depth 58.71 (50..65) full 0.70573 def 0.368 w 16.21
+A 48 free periodic uniform depth 58.71 (50..65) full 0.93663 def 0.069 w 16.21
+A 48 free shuffled burst depth 65.67 (57..72) full 0.0 def 6.688 w 5.81
+A 48 free shuffled uniform depth 65.67 (57..72) full 0.04861 def 2.412 w 5.81
+A 48 layer fresh burst depth 32 (32..32) full 0.00347 def 3.299 w 11.44
+A 48 layer fresh uniform depth 32 (32..32) full 0.69531 def 0.35 w 11.44
+A 48 layer periodic burst depth 32 (32..32) full 0.01476 def 3.165 w 19.69
+A 48 layer periodic uniform depth 32 (32..32) full 0.09375 def 1.951 w 19.69
+A 96 free fresh burst depth 60.25 (56..65) full 0.0 def 13.275 w 9.81
+A 96 free fresh uniform depth 60.25 (56..65) full 0.22309 def 1.442 w 9.81
+A 96 free periodic burst depth 60.88 (50..74) full 0.0 def 6.838 w 16.25
+A 96 free periodic uniform depth 60.88 (50..74) full 0.9592 def 0.043 w 16.25
+A 96 free shuffled burst depth 66.17 (61..73) full 0.0 def 15.556 w 5.83
+A 96 free shuffled uniform depth 66.17 (61..73) full 0.00347 def 4.375 w 5.83
+A 96 layer fresh burst depth 32 (32..32) full 0.0 def 12.426 w 10.64
+A 96 layer fresh uniform depth 32 (32..32) full 0.39149 def 0.906 w 10.64
+A 96 layer periodic burst depth 32 (32..32) full 0.0 def 7.082 w 19.54
+A 96 layer periodic uniform depth 32 (32..32) full 0.01823 def 3.457 w 19.54
+A 192 free fresh burst depth 61.54 (57..68) full 0.0 def 31.224 w 9.66
+A 192 free fresh uniform depth 61.54 (57..68) full 0.04514 def 2.892 w 9.66
+A 192 free periodic burst depth 65.75 (51..74) full 0.0 def 24.865 w 16.6
+A 192 free periodic uniform depth 65.75 (51..74) full 0.91667 def 0.089 w 16.6
+A 192 free shuffled burst depth 67.88 (64..72) full 0.0 def 33.617 w 5.82
+A 192 free shuffled uniform depth 67.88 (64..72) full 0.0 def 9.597 w 5.82
+A 192 layer fresh burst depth 32 (32..32) full 0.0 def 30.458 w 10.84
+A 192 layer fresh uniform depth 32 (32..32) full 0.1033 def 2.141 w 10.84
+A 192 layer periodic burst depth 32 (32..32) full 0.0 def 25.446 w 18.9
+A 192 layer periodic uniform depth 32 (32..32) full 0.0 def 7.286 w 18.9
+A common depth band {'n': 48, 'depth_lo': 56, 'depth_hi': 59, 'p_count': 10, 'f_count': 16, 'p_full': 0.9416666666666667, 'f_full': 0.5065104166666666, 'eligible': True}
+A common depth band {'n': 96, 'depth_lo': 56, 'depth_hi': 59, 'p_count': 10, 'f_count': 9, 'p_full': 0.9458333333333333, 'f_full': 0.1388888888888889, 'eligible': True}
+A common depth band {'n': 192, 'depth_lo': 64, 'depth_hi': 67, 'p_count': 13, 'f_count': 4, 'p_full': 0.905448717948718, 'f_full': 0.078125, 'eligible': True}
+eligible depth bands 48 1
+eligible depth bands 96 1
+eligible depth bands 192 1
+B 48 periodic heldout mix 2.89439 train 2.6302 weight 19.052 families [('burst', 0.00521, 3.1285), ('burst_all', 0.00521, 3.1784), ('double', 0.01042, 3.5651), ('uniform', 0.07292, 1.9896)]
+B 48 spread heldout mix 2.09447 train 1.8932 weight 28.312 families [('burst', 0.01042, 2.5399), ('burst_all', 0.01042, 2.5742), ('double', 0.02214, 2.7083), ('uniform', 0.28516, 1.0352)]
+B 48 rank heldout mix 0.68663 train 0.2031 weight 15.63 families [('burst', 0.47396, 0.6771), ('burst_all', 0.52474, 0.6016), ('double', 0.25, 1.1862), ('uniform', 0.8151, 0.1966)]
+B 48 random-best heldout mix 1.12153 train 0.8542 weight 11.161 families [('burst', 0.0816, 1.849), ('burst_all', 0.10547, 1.7656), ('double', 0.25391, 1.2786), ('uniform', 0.79557, 0.237)]
+B 96 periodic heldout mix 6.70027 train 5.7292 weight 18.708 families [('burst', 0.0, 7.567), ('burst_all', 0.0, 7.5671), ('double', 0.0, 8.582), ('uniform', 0.00781, 3.9518)]
+B 96 spread heldout mix 5.24299 train 4.2917 weight 25.724 families [('burst', 0.0, 6.1287), ('burst_all', 0.0, 6.1341), ('double', 0.0, 7.3242), ('uniform', 0.0638, 2.276)]
+B 96 rank heldout mix 4.30537 train 3.0286 weight 17.848 families [('burst', 0.0, 5.8601), ('burst_all', 0.0, 5.8001), ('double', 0.0013, 5.7396), ('uniform', 0.24219, 1.3164)]
+B 96 random-best heldout mix 5.75329 train 4.9349 weight 15.383 families [('burst', 0.0, 7.9955), ('burst_all', 0.0, 7.985), ('double', 0.0, 7.099), ('uniform', 0.13802, 2.1654)]
+B 192 periodic heldout mix 17.09248 train 16.8099 weight 18.54 families [('burst', 0.0, 25.7826), ('burst_all', 0.0, 25.7852), ('double', 0.0, 17.7917), ('uniform', 0.0, 7.7031)]
+B 192 spread heldout mix 15.02587 train 14.737 weight 23.33 families [('burst', 0.0, 24.4917), ('burst_all', 0.0, 24.4997), ('double', 0.0, 15.5755), ('uniform', 0.00911, 5.0104)]
+B 192 rank heldout mix 14.79442 train 13.2812 weight 17.204 families [('burst', 0.0, 24.9184), ('burst_all', 0.0, 24.8763), ('double', 0.0, 15.888), ('uniform', 0.02865, 3.5768)]
+B 192 random-best heldout mix 17.03261 train 15.6849 weight 13.492 families [('burst', 0.0, 26.8569), ('burst_all', 0.0, 26.8473), ('double', 0.0, 19.2448), ('uniform', 0.00521, 4.9961)]
+B delta comparator minus rank {'n': 48, 'comparison': 'periodic', 'comparator': 2.894386574074074, 'rank': 0.6866319444444444, 'delta': 2.2077546296296298, 'lo95': 1.9755027488425925, 'hi95': 2.4236400462962964}
+B delta comparator minus rank {'n': 48, 'comparison': 'spread', 'comparator': 2.0944733796296298, 'rank': 0.6866319444444444, 'delta': 1.4078414351851851, 'lo95': 1.2314525462962962, 'hi95': 1.578276909722222}
+B delta comparator minus rank {'n': 48, 'comparison': 'random-best', 'comparator': 1.1215277777777777, 'rank': 0.6866319444444444, 'delta': 0.43489583333333337, 'lo95': 0.21208767361111114, 'hi95': 0.6687102141203702}
+B delta comparator minus rank {'n': 96, 'comparison': 'periodic', 'comparator': 6.700272817460318, 'rank': 4.3053695436507935, 'delta': 2.394903273809524, 'lo95': 2.1012896825396825, 'hi95': 2.7101376488095235}
+B delta comparator minus rank {'n': 96, 'comparison': 'spread', 'comparator': 5.242993551587301, 'rank': 4.3053695436507935, 'delta': 0.937624007936508, 'lo95': 0.667861793154762, 'hi95': 1.2274336557539685}
+B delta comparator minus rank {'n': 96, 'comparison': 'random-best', 'comparator': 5.7532862103174605, 'rank': 4.3053695436507935, 'delta': 1.4479166666666667, 'lo95': 1.2496713789682539, 'hi95': 1.6380518353174602}
+B delta comparator minus rank {'n': 192, 'comparison': 'periodic', 'comparator': 17.092476851851853, 'rank': 14.79441550925926, 'delta': 2.298061342592592, 'lo95': 2.0113035300925928, 'hi95': 2.571540798611111}
+B delta comparator minus rank {'n': 192, 'comparison': 'spread', 'comparator': 15.025868055555556, 'rank': 14.79441550925926, 'delta': 0.23145254629629652, 'lo95': 0.01064742476851876, 'hi95': 0.4570109953703698}
+B delta comparator minus rank {'n': 192, 'comparison': 'random-best', 'comparator': 17.032609953703705, 'rank': 14.79441550925926, 'delta': 2.238194444444445, 'lo95': 1.8792621527777784, 'hi95': 2.5863158275462967}
+B unknown rate 48 12 uniform [('periodic', 0.42708, 0.7865), ('random-best', 0.94922, 0.0521), ('rank', 0.97266, 0.0286), ('spread', 0.76953, 0.2435)]
+B unknown rate 48 12 burst [('periodic', 0.14583, 1.6576), ('random-best', 0.58854, 0.5365), ('rank', 0.86198, 0.1406), ('spread', 0.20703, 1.0117)]
+B unknown rate 48 12 double [('periodic', 0.11979, 1.7865), ('random-best', 0.68359, 0.388), ('rank', 0.72917, 0.3164), ('spread', 0.24479, 1.1536)]
+B unknown rate 48 21 uniform [('periodic', 0.01823, 2.8737), ('random-best', 0.50911, 0.6484), ('rank', 0.53906, 0.582), ('spread', 0.06771, 1.8997)]
+B unknown rate 48 21 burst [('periodic', 0.0, 4.4505), ('random-best', 0.00911, 2.832), ('rank', 0.20182, 1.3672), ('spread', 0.0, 3.9219)]
+B unknown rate 48 21 double [('periodic', 0.0, 4.5794), ('random-best', 0.07422, 2.2383), ('rank', 0.08594, 1.9948), ('spread', 0.0, 3.7396)]
+B unknown rate 96 24 uniform [('periodic', 0.14453, 1.7383), ('random-best', 0.42448, 0.8607), ('rank', 0.69401, 0.3477), ('spread', 0.49479, 0.6628)]
+B unknown rate 96 24 burst [('periodic', 0.01823, 3.7884), ('random-best', 0.01432, 3.5436), ('rank', 0.11133, 1.9557), ('spread', 0.01823, 2.765)]
+B unknown rate 96 24 double [('periodic', 0.00781, 4.5391), ('random-best', 0.01693, 3.4258), ('rank', 0.11979, 2.3242), ('spread', 0.03255, 3.6029)]
+B unknown rate 96 42 uniform [('periodic', 0.0, 5.6471), ('random-best', 0.02865, 3.5208), ('rank', 0.04948, 2.3685), ('spread', 0.0013, 3.9323)]
+B unknown rate 96 42 burst [('periodic', 0.0, 10.5547), ('random-best', 0.0, 10.9746), ('rank', 0.0, 8.7936), ('spread', 0.0, 9.1081)]
+B unknown rate 96 42 double [('periodic', 0.0, 10.8581), ('random-best', 0.0, 9.3841), ('rank', 0.0, 7.6458), ('spread', 0.0, 9.6042)]
+B unknown rate 192 48 uniform [('periodic', 0.02474, 3.487), ('random-best', 0.11589, 1.9948), ('rank', 0.29818, 1.1289), ('spread', 0.15885, 1.7214)]
+B unknown rate 192 48 burst [('periodic', 0.0, 13.7852), ('random-best', 0.0, 14.8473), ('rank', 0.0, 12.8763), ('spread', 0.0, 12.4997)]
+B unknown rate 192 48 double [('periodic', 0.0, 9.5352), ('random-best', 0.0, 9.5026), ('rank', 0.0, 7.3802), ('spread', 0.0, 7.8698)]
+B unknown rate 192 84 uniform [('periodic', 0.0, 11.1523), ('random-best', 0.0013, 7.8047), ('rank', 0.0, 6.4089), ('spread', 0.0, 8.4128)]
+B unknown rate 192 84 burst [('periodic', 0.0, 31.7852), ('random-best', 0.0, 32.8473), ('rank', 0.0, 30.8763), ('spread', 0.0, 30.4997)]
+B unknown rate 192 84 double [('periodic', 0.0, 24.4245), ('random-best', 0.0, 25.8451), ('rank', 0.0, 22.6224), ('spread', 0.0, 22.2526)]
+C {'n': 12, 'circuits': 128, 'rank_evals': 63360, 'exact_d_mean': 1.9140625, 'min_d': 1, 'max_d': 3, 'd_equals_d2': 113, 'corr_d_d2': 0.8426887422820194, 'corr_d_weight': 0.5212040751690321, 'corr_full_d': 0.9088541532149487, 'corr_full_weight': 0.6284514334988167}
+C {'n': 16, 'circuits': 128, 'rank_evals': 1025024, 'exact_d_mean': 1.8046875, 'min_d': 1, 'max_d': 3, 'd_equals_d2': 119, 'corr_d_d2': 0.943743278458841, 'corr_d_weight': 0.40131807704698935, 'corr_full_d': 0.6438358737944949, 'corr_full_weight': 0.03620815823391548}
+hypotheses [{'hypothesis': 'H1', 'passed': False, 'statistic': 'free difference=0.73611111; depth delta=0.62500000; layer difference=-0.37326389', 'ci': 'see A_diffs.csv'}, {'hypothesis': 'H2', 'passed': True, 'statistic': '2.20775463 bits, threshold 0.5', 'ci': '[1.97550275,2.42364005]'}, {'hypothesis': 'H3', 'passed': True, 'statistic': '1.40784144 bits, threshold 0.25', 'ci': '[1.23145255,1.57827691]'}, {'hypothesis': 'H4', 'passed': True, 'statistic': '0.54242520, threshold .1', 'ci': 'descriptive exact enumeration of sampled codes'}]
+main evaluation counts 57600 139008 1088384

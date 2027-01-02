@@ -1,0 +1,16 @@
+test_depth_and_layer_semantics (test_experiment.Tests.test_depth_and_layer_semantics) ... ok
+test_depth_free_layer_reordering (test_experiment.Tests.test_depth_free_layer_reordering) ... ok
+test_light_cone_impossibility (test_experiment.Tests.test_light_cone_impossibility) ... ok
+test_mask_partitions (test_experiment.Tests.test_mask_partitions) ... ok
+test_min_distance_and_erasure_direct (test_experiment.Tests.test_min_distance_and_erasure_direct) ... ok
+test_mutation (test_experiment.Tests.test_mutation) ... ok
+test_rank_vs_linear_span (test_experiment.Tests.test_rank_vs_linear_span) ... ok
+test_search_budget_and_best_keys (test_experiment.Tests.test_search_budget_and_best_keys) ... ok
+test_high_order_counterexample (test_supplement.Supplement.test_high_order_counterexample) ... ok
+test_kernel_span (test_supplement.Supplement.test_kernel_span) ... ok
+test_objectives_use_correct_metrics (test_supplement.Supplement.test_objectives_use_correct_metrics) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.217s
+
+OK

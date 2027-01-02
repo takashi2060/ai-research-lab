@@ -1,0 +1,5 @@
+hypothesis,passed,statistic,ci
+H1,False,free difference=0.73611111; depth delta=0.62500000; layer difference=-0.37326389,see A_diffs.csv
+H2,True,"2.20775463 bits, threshold 0.5","[1.97550275,2.42364005]"
+H3,True,"1.40784144 bits, threshold 0.25","[1.23145255,1.57827691]"
+H4,True,"0.54242520, threshold .1",descriptive exact enumeration of sampled codes
