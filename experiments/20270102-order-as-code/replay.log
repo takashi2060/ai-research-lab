@@ -1,0 +1,5 @@
+raw_24.csv byte-identical
+raw_48.csv byte-identical
+raw_96.csv byte-identical
+small.csv byte-identical
+counterexample.json byte-identical

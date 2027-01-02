@@ -1,0 +1,42 @@
+rows 15552 evaluations 684288
+local circuits 2304
+{'hypothesis': 'H1', 'mean_a': 0.5494791666666666, 'mean_b': 0.9427083333333334, 'delta': -0.3932291666666667, 'lo95': -0.4661783854166667, 'hi95': -0.3177083333333333, 'threshold': 0.1, 'passed': False}
+{'hypothesis': 'H2', 'mean_a': 0.0026041666666666665, 'mean_b': 0.23177083333333331, 'delta': -0.22916666666666666, 'lo95': -0.2421875, 'hi95': -0.2144097222222222, 'threshold': 0.2, 'passed': False}
+n48 r 2
+periodic random/burst 0.0599 0.0 mean_weight 4.872 def 2.139 6.751
+fresh random/burst 0.0247 0.0 mean_weight 4.144 def 2.944 7.372
+shuffled random/burst 0.0 0.0 mean_weight 2.646 def 5.311 8.266
+brick random/burst 0.0 0.0 mean_weight 1.0 def 8.984 9.0
+n48 r 4
+periodic random/burst 0.5339 0.0 mean_weight 8.592 def 0.599 4.03
+fresh random/burst 0.1263 0.0 mean_weight 6.068 def 1.797 6.337
+shuffled random/burst 0.0013 0.0 mean_weight 3.964 def 3.564 7.648
+brick random/burst 0.0 0.0 mean_weight 1.0 def 8.984 9.0
+n48 r 8
+periodic random/burst 0.9427 0.691 mean_weight 16.438 def 0.059 0.396
+fresh random/burst 0.5495 0.0009 mean_weight 9.703 def 0.569 4.23
+shuffled random/burst 0.0612 0.0 mean_weight 6.059 def 1.983 6.405
+brick random/burst 0.0 0.0 mean_weight 1.0 def 8.984 9.0
+n48 r 16
+periodic random/burst 0.9766 0.9766 mean_weight 23.78 def 0.023 0.023
+fresh random/burst 0.9596 0.3655 mean_weight 17.5 def 0.042 0.952
+shuffled random/burst 0.4258 0.0 mean_weight 9.234 def 0.773 4.668
+brick random/burst 0.0 0.0 mean_weight 1.0 def 8.984 9.0
+dense 24 6 observed 0.99349 expected 0.9847
+dense 24 9 observed 0.89583 expected 0.88036
+dense 24 12 observed 0.30208 expected 0.28893
+dense 48 12 observed 0.9987 expected 0.99976
+dense 48 18 observed 0.98177 expected 0.98446
+dense 48 24 observed 0.25521 expected 0.28879
+dense 96 24 observed 1.0 expected 1.0
+dense 96 36 observed 1.0 expected 0.99976
+dense 96 48 observed 0.29818 expected 0.28879
+Spearman weight vs random success all local methods 0.9507619818503948
+Spearman periodic 0.05149637128562714
+Spearman fresh 0.0008756709268912144
+Spearman shuffled 0.5769660443555528
+n48 r4 burst m12 layouts
+periodic 0.1415 0.2127
+fresh 0.0026 0.2318
+shuffled 0.0 0.2413
+brick 0.0 0.0208

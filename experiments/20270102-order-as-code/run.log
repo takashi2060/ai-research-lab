@@ -1,0 +1,4 @@
+small {'sampled': 2000, 'distinct_weight_vectors': 717, 'gap': 0.6071428571428571}
+n=24 rows=5184 evaluations=145152 seconds=1.21
+n=48 rows=5184 evaluations=207360 seconds=2.23
+n=96 rows=5184 evaluations=331776 seconds=11.06

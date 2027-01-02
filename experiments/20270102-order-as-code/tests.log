@@ -1,0 +1,13 @@
+test_dense (test_experiment.Tests.test_dense) ... ok
+test_masks (test_experiment.Tests.test_masks) ... ok
+test_no_information_loss_no_erasure (test_experiment.Tests.test_no_information_loss_no_erasure) ... ok
+test_rank_exhaustive_independent (test_experiment.Tests.test_rank_exhaustive_independent) ... ok
+test_rank_known (test_experiment.Tests.test_rank_known) ... ok
+test_reversal (test_experiment.Tests.test_reversal) ... ok
+test_schedule_multisets (test_experiment.Tests.test_schedule_multisets) ... ok
+test_small_rank_against_span (test_experiment.Tests.test_small_rank_against_span) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.022s
+
+OK
